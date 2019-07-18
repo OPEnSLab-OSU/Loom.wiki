@@ -33,7 +33,7 @@ If possible, use one of our provided templates to start your module to maintain 
 
 ## Implementing a Module
 
-The templates are intended to give you a clear direction when implementing your class. Often, the example code for a component translates well into the methods of a `LoomModule`. Please make use of [Loom's style guide](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Documentation_Style_Guide.md) for clean, consistent code and documentation. It is expected that you fully document your class. In addition to the templates and the style guide, looking at other classes in Loom can guide your implementation.
+The templates are intended to give you a clear direction when implementing your class. Often, the example code for a component translates well into the methods of a `LoomModule`. Please make use of [Loom's style guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Documentation-Style-Guide) for clean, consistent code and documentation. It is expected that you fully document your class. In addition to the templates and the style guide, looking at other classes in Loom can guide your implementation.
 
 ### Naming
 
@@ -57,7 +57,7 @@ This is where you will setup the variables of your class instance and setup the 
 
 There are two constructors that should be implemented (though you can implement more if necessary).
 
-One takes all of the necessary arguments to configure the class. The parameters can have default values. See the constructor section of the [Style Guide](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Documentation_Style_Guide.md#constructor) for proper documentation of this constructor.
+One takes all of the necessary arguments to configure the class. The parameters can have default values. See the constructor section of the [Style Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Documentation-Style-Guide#constructor) for proper documentation of this constructor.
 
 The other constructor only takes a `JsonArrayConst` and expands the array, forwarding the elements of the array as arguments to the other constructor (this known as constructor delegation).
 
@@ -575,7 +575,7 @@ case 0x49 : // TSL2561 / AS726X / AS7265X
 
 ## Documenting Additions
 
-Follow our [style guide](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Documentation_Style_Guide.md) for documentation and ensuring that any new module classes appear as options in the configurator and that the methods are documented in the Doxygen generated documentation.
+Follow our [style guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Documentation-Style-Guide) for documentation and ensuring that any new module classes appear as options in the configurator and that the methods are documented in the Doxygen generated documentation.
 
 If you are part of the OPEnS lab, you might also add information to the [wiki](#https://wiki.open-sensing.org/doku.php?id=loom).
 

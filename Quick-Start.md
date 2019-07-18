@@ -134,7 +134,7 @@ JsonObject command;
 Manager.cmd_route(command);
 ```
 
-For more details on executing commands and how the Json of a command is structured, see the [Executing Commands](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Executing_Commands.md) readme.
+For more details on executing commands and how the Json of a command is structured, see the [Executing Commands](https://github.com/OPEnSLab-OSU/Loom/wiki/Executing-Commands) page.
 
 #### More
 
@@ -236,7 +236,7 @@ LPrintlnAll(1, 2.34, true, "string", String("another string"));
 
 ## Contribute to Loom
 
-Is there hardware support or other feature you would like to add to Loom? Follow our [guide to contribute to Loom](https://github.com/OPEnSLab-OSU/Loom/Readme_Contributing.md)
+Is there hardware support or other feature you would like to add to Loom? Follow our [guide to contribute to Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/Contributing-to-Loom)
 
 ## Basic Example
 
