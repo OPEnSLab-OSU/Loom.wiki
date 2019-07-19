@@ -245,7 +245,7 @@ InterruptManager().RTC_alarm_duration_from_last(0, 0, 5, 0);
 
 ### More
 
-See the [Interrupt Manager documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/class_loom___interrupt___manager.html) for complete list of available methods.
+See the [Interrupt Manager documentation](https://openslab-osu.github.io/Loom/html/class_loom___interrupt___manager.html) for complete list of available methods.
 
 ## Sleep Manager
 
@@ -274,7 +274,7 @@ Manager.SleepManager.powerDown();
 
 ### More
 
-See the [Sleep Manager documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/class_loom___sleep___manager.html) for complete list of available methods.
+See the [Sleep Manager documentation](https://openslab-osu.github.io/Loom/html/class_loom___sleep___manager.html) for complete list of available methods.
 
 ## Multiplexer
 
@@ -319,4 +319,4 @@ LoomI2CSensor* sensor =	Manager.Multiplexer.get_sensor(index);
 
 ### More
 
-See the [Multiplexer documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/class_loom___multiplexer.html) for complete list of available methods.
+See the [Multiplexer documentation](https://openslab-osu.github.io/Loom/html/class_loom___multiplexer.html) for complete list of available methods.

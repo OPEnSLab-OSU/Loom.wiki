@@ -111,5 +111,5 @@ Once the code compiles, upload it, open the Serial monitor an see if everything 
 
 ## Customizing Device
 
-Once you've made it this far, you should be able to run the example code to get data logged to your spreadsheet. Now you can tailor your device and the code to fit your project. Our [Quick Start Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start) and the code [Documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/) are likely good resources to start with to do this.
+Once you've made it this far, you should be able to run the example code to get data logged to your spreadsheet. Now you can tailor your device and the code to fit your project. Our [Quick Start Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start) and the code [Documentation](https://openslab-osu.github.io/Loom/html) are likely good resources to start with to do this.
 

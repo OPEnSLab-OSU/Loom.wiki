@@ -17,7 +17,7 @@ In many cases, additions to Loom will take the form of adding a class inheriting
 
 ### Templates
 
-If possible, use one of our provided templates to start your module to maintain consistency and make it clear what you need to implement. The class [hierarchy graph](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/inherits.html) in the documentation may be useful for determining where in the inheritance tree your module fits. Pick the best match to your module from the following templates (which can be found in the library under /Loom/Templates or on [GitHub](https://github.com/OPEnSLab-OSU/Loom/tree/master/Templates)):
+If possible, use one of our provided templates to start your module to maintain consistency and make it clear what you need to implement. The class [hierarchy graph](https://openslab-osu.github.io/Loom/html/inherits.html) in the documentation may be useful for determining where in the inheritance tree your module fits. Pick the best match to your module from the following templates (which can be found in the library under /Loom/Templates or on [GitHub](https://github.com/OPEnSLab-OSU/Loom/tree/master/Templates)):
 
 - Module 
 - Sensor
@@ -196,7 +196,7 @@ If your sensor has different modes, you can use a member of the class to track t
 
 The `package()` method is called to copy the measured data (stored in member variables) into a standardized format within a `JsonObject`. This method is typically called by a `LoomManager` by iterating over modules sending them a Json object to add to, but a user can call the method directly if they need to.
 
-This method is easy to implement, using the provided `template<typename... Args> void package_json(JsonObject json, const char* module_name, const Args... args)` (see the [documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/_loom___package_8h.html) for full details on this function). The function works by sending the `JsonObject` sent to `package()`, the module name, and then alternating keys and values. The keys need to be c-strings, the values can be anything. Here is the `Loom_TSL2591` example:
+This method is easy to implement, using the provided `template<typename... Args> void package_json(JsonObject json, const char* module_name, const Args... args)` (see the [documentation](https://openslab-osu.github.io/Loom/html/_loom___package_8h.html) for full details on this function). The function works by sending the `JsonObject` sent to `package()`, the module name, and then alternating keys and values. The keys need to be c-strings, the values can be anything. Here is the `Loom_TSL2591` example:
 
 ```cpp
 void Loom_TSL2591::package(JsonObject json)
@@ -219,7 +219,7 @@ void Loom_TSL2591::package(JsonObject json)
 
 ### Support for Executing Commands
 
-The `bool cmd_route(JsonObject)` method pertains mostly to running commands to control an actuator, but can  be implemented by any module to execute an of its methods based on a command JsonObject. Using the `template<typename FName, typename FType, typename... Args> bool functionRoute(const char* name, const FName fName, const FType f, const Args... args)` function you can associate strings with methods of the class to execute, with the arguments provided in the JsonObject command. See the [documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/_loom___misc_8h.html) if you want more details on that function. 
+The `bool cmd_route(JsonObject)` method pertains mostly to running commands to control an actuator, but can  be implemented by any module to execute an of its methods based on a command JsonObject. Using the `template<typename FName, typename FType, typename... Args> bool functionRoute(const char* name, const FName fName, const FType f, const Args... args)` function you can associate strings with methods of the class to execute, with the arguments provided in the JsonObject command. See the [documentation](https://openslab-osu.github.io/Loom/html/_loom___misc_8h.html) if you want more details on that function. 
 
 The function takes a c-string representing a function to call, and then alternating c-strings and lambda functions that expand the json command's arguments to arguments to a method of the class.
 
@@ -413,7 +413,7 @@ This file is dedicated to the implementation of the module access methods descri
 
 **Note:** The `<module-type>` refers to the `LoomModule::Type` enum value. See the above section on [adding to LoomModule.h](#loommodule.h) for details on this enum.
 
-**Note:** The `manager-module-list>` refers to which vector the Manager keeps pointers to your module in. Sensor modules go in `sensor_modules`, actuators in `actuator_modules`, etc. If you module does not fit any of the existing lists, you will probably add it to `other_modules`. See the "Protected Attributes" section of the `LoomManager` [documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/class_loom_manager.html) or the protected members of the `LoomManager` class declaration in "Loom_Manager.h" file for the available vectors to sort into.
+**Note:** The `manager-module-list>` refers to which vector the Manager keeps pointers to your module in. Sensor modules go in `sensor_modules`, actuators in `actuator_modules`, etc. If you module does not fit any of the existing lists, you will probably add it to `other_modules`. See the "Protected Attributes" section of the `LoomManager` [documentation](https://openslab-osu.github.io/Loom/html/class_loom_manager.html) or the protected members of the `LoomManager` class declaration in "Loom_Manager.h" file for the available vectors to sort into.
 
 **Example:**
 

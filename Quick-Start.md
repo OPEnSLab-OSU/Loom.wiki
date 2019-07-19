@@ -38,7 +38,7 @@ The configuration of a device is specified via a JSON configuration. In examples
 
 The external .h file options are preferred, either of these two versions is fine, but the "pretty" format takes up more space, so for deployments, prefer "compact".
 
-See the [documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/) or source code (.h files) for valid module parameter.
+See the [documentation](https://openslab-osu.github.io/Loom/html) or source code (.h files) for valid module parameter.
 
 #### Including configuration 
 
@@ -138,7 +138,7 @@ For more details on executing commands and how the Json of a command is structur
 
 #### More
 
-See the [LoomManager Documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/class_loom_manager.html) for all avaible `LoomManager` methods.
+See the [LoomManager Documentation](https://openslab-osu.github.io/Loom/html/class_loom_manager.html) for all avaible `LoomManager` methods.
 
 ### Module
 
@@ -184,7 +184,7 @@ In some cases behavior might work fine but as the two objects are different, cha
 
 #### Available Methods
 
-See the [Documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/inherits.html) for available methods of individual modules.
+See the [Documentation](https://openslab-osu.github.io/Loom/html/inherits.html) for available methods of individual modules.
 
 ### Secondary Managers
 
@@ -232,7 +232,7 @@ LPrintlnAll(1, 2.34, true, "string", String("another string"));
 
 [Wiki](https://wiki.open-sensing.org/doku.php?id=loom) for general documentation not contained in GitHub readmes
 
-[Doxygen generated documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/) for documentation of the code and how to use
+[Doxygen generated documentation](https://openslab-osu.github.io/Loom/html) for documentation of the code and how to use
 
 ## Contribute to Loom
 
