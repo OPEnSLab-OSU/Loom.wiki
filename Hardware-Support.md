@@ -19,9 +19,9 @@ This readme lists the hardware currently supported by Loom, providing a brief de
 
 ### WiFi
 
-**Resources:**
+**Resources:** [Adafruit Feather M0 WiFi Product Page](https://www.adafruit.com/product/3010)
 
-**Dependencies:** [WiFi101](https://github.com/arduino-libraries/WiFi101)
+**Dependencies:** [WiFi201](https://github.com/OPEnSLab-OSU/WiFi201)
 
 **Features:**
 
@@ -29,7 +29,7 @@ This readme lists the hardware currently supported by Loom, providing a brief de
 
 ### LoRa
 
-**Resources:**
+**Resources:** [Adafruit Feather M0 LoRa Product Page](https://www.adafruit.com/product/3178)
 
 **Dependencies:** [RadioHead](https://github.com/adafruit/RadioHead)
 
@@ -45,19 +45,19 @@ This readme lists the hardware currently supported by Loom, providing a brief de
 
 **Dependencies:** [RF24](https://github.com/nRF24/RF24) | [RF24Network](https://github.com/nRF24/RF24Network)
 
-The libraries for nRF support - [RF24](https://github.com/nRF24/RF24) and [RF24Network](https://github.com/nRF24/RF24Network) - need to be the optimized forks, not the defaults provided the Arduino library manager. The correct versions are provided in the [Loom dependencies](https://github.com/OPEnSLab-OSU/InternetOfAg/tree/master/Dependencies) folder.
+The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Network](https://github.com/nRF24/RF24Network)) need to be the optimized forks, not the defaults provided the Arduino library manager. 
 
 ### Ethernet
 
-**Resources:**
+**Resources:** [Adafruit Ethernet Featherwing Product Page](https://www.adafruit.com/product/3201)
 
-**Dependencies:**
+**Dependencies:** [EthernetLarge](https://github.com/OPEnSLab-OSU/EthernetLarge)
 
 ### Cellular
 
-**Resources:**
+**Resources:** [Adafruit FONA 808 Product Page](https://www.adafruit.com/product/2542)
 
-**Dependencies:**
+**Dependencies:** [Adafruit_FONA](https://github.com/adafruit/Adafruit_FONA)
 
 ## Data Logging
 
@@ -65,25 +65,25 @@ The libraries for nRF support - [RF24](https://github.com/nRF24/RF24) and [RF24N
 
 **Resources:** [Adafruit Featherwing Product Page](https://www.adafruit.com/product/2922) | [Adafruit Breakout Product Page](https://www.adafruit.com/product/254)
 
-**Dependencies:**
+**Dependencies:** [SD](https://github.com/arduino-libraries/SD)
 
 ### DS3231 RTC
 
-**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/3028)
+**Resources:** [Adafruit DS3231 Precision RTC FeatherWing Product Page](https://www.adafruit.com/product/3028)
 
-**Dependencies:**
+**Dependencies:** [OPEnS_RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC)
 
 ### Adalogger + PCF8523 RTC
 
 **Resources:**  [Adafruit Adalogger Featherwing Product Page](https://www.adafruit.com/product/2922)
 
-**Dependencies:**
+**Dependencies:** [OPEnS_RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC)
 
 ### Adafruit Feather M0 Adalogger
 
-**Resources:**
+**Resources:** [Adafruit Feather M0 Adalogger Product Page](https://www.adafruit.com/product/2796)
 
-**Dependencies:**
+**Dependencies:** [SD](https://github.com/arduino-libraries/SD)
 
 ## Sensors
 
@@ -230,6 +230,17 @@ The libraries for nRF support - [RF24](https://github.com/nRF24/RF24) and [RF24N
 - Same address as multiplexer (0x70)
 - **Multiplexer must use another address if being used with this sensor**
 
+### MMA8451 Triple-Axis Accelerometer
+
+**Resources:** [Adafruit MMA8451 Accelerometer Breakout Product Page](https://www.adafruit.com/product/2019)
+
+**Dependencies:** [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor) | [Adafruit_MMA8451_Library](https://github.com/adafruit/Adafruit_MMA8451_Library)
+
+**Technical Details**
+
+- ±2/4/8g
+- 14 bit
+
 ### MPU6050 Accelerometer / Gyroscope
 
 **Resources:** [Amazon Product Page](https://www.amazon.com/MPU-6050-MPU6050-Accelerometer-Gyroscope-Converter/dp/B008BOPN40/ref=asc_df_B008BOPN40/?tag=hyprod-20&linkCode=df0&hvadid=309773039951&hvpos=1o2&hvnetw=g&hvrand=3728702383655605371&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1024429&hvtargid=pla-366166873147&psc=1) | [MPU6050 Datasheet](https://store.invensense.com/datasheets/invensense/MPU-6050_DataSheet_V3%204.pdf)
@@ -284,6 +295,12 @@ The libraries for nRF support - [RF24](https://github.com/nRF24/RF24) and [RF24N
 **Additional Notes**
 
 - Has a heater function to remove condensation
+
+### TMP007 Contact-less Infrared Thermopile Sensor 
+
+**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/2023)
+
+**Dependencies:** [Adafruit_TMP007_Library](https://github.com/adafruit/Adafruit_TMP007_Library)
 
 ### TSL2561 Luminosity Sensor
 
@@ -340,6 +357,19 @@ The libraries for nRF support - [RF24](https://github.com/nRF24/RF24) and [RF24N
 ### SPI Sensors
 
 ------
+
+### MAX31855 Thermocouple Amplifier
+
+**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/269)
+
+**Dependencies:** [Adafruit-MAX31855-library](https://github.com/adafruit/Adafruit-MAX31855-library)
+
+- Works with any K type thermocouple
+- Will not work with any other kind of thermocouple other than K type
+- **-200°C to +1350°C output in 0.25 degree increments** - note that K thermocouples have about ±2°C to ±6°C accuracy
+- Internal temperature reading
+- 3.3 to 5v power supply and logic level compliant!
+- SPI data output requires any 3 digital I/O pins.
 
 ### MAX31856 Universal Thermocouple Amplifier
 
