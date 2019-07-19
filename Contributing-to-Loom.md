@@ -9,7 +9,7 @@
 
 ## Create Branch or Fork
 
-
+See this GitHub guide on [Forking Projects](https://guides.github.com/activities/forking/) or this more in depth [GitHub help article](https://help.github.com/en/articles/fork-a-repo) on how to create and use forks of a repository.
 
 ## Starting a Module Class
 
@@ -589,3 +589,4 @@ Once you have written and tested you example(s), you can copy it into the Loom/e
 
 ## Making a Pull Request
 
+See this GitHub's [Creating a pull request](https://help.github.com/en/articles/creating-a-pull-request) or [Creating a pull request from a fork](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) on how to do this.
