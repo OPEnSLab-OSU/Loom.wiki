@@ -12,7 +12,7 @@ This guide is intended to help users with the typical usage of Loom.
 
 ## Setup Arduino
 
-If you haven't already, set up Arduino following our [IDE Setup Guide](https://wiki.open-sensing.org/doku.php?id=ide-setup).
+If you haven't already, set up Arduino following our [IDE Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup).
 
 ## Install Loom Library 
 
