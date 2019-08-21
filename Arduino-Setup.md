@@ -9,17 +9,16 @@
 - Get and install the [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 - Follow Adafruit's [instructions](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/overview) on how to:
   - Add the Adafruit boards index (i.e. https://adafruit.github.io/arduino-board-index/package_adafruit_index.json)
-  - Install Adafruit boards
-    - Make sure to install: 
-      - Arduino SAMD Boards (32-bits ARM Cortex-M0+)
-      - Adafruit SAMD Boards
+  - Install M0 board support
+    - Arduino SAMD Boards (32-bits ARM Cortex-M0+)
+    - Adafruit SAMD Boards
   - Install drivers if on Windows 7
 
 ## **Install the Loom Dependencies**
 
-The Loom dependecies are provided [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary)
+The Loom dependecies are provided [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/tree/master/Dependencies)
 
-If you download a zip file of that repository, unzip it and then unzip the files in the dependencies folder. The unzipped folders should be moved to the Arduino libraries folder (follow Arduino's [guide](https://www.arduino.cc/en/guide/libraries) for more details on this process).
+If you download a zip file of that repository, unzip it and then unzip the files in the dependencies folder. The unzipped folders should be moved to the Arduino libraries folder (follow Arduino's [guide](https://www.arduino.cc/en/guide/libraries) for more details on this process). Alternatively, if you just need the dependencies you can download just a zip of the dependencies [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip)
 
 **Mac/Linux**
 
@@ -43,6 +42,10 @@ Or:
 - Select all of the zip folders
 - Right-click and use 7zip or equivalent to extract the folders (use "extract here")
 - Once all of the zip files have been extracted as folders, drag them all to the folder: `Documents/Arduino/libraries`
+
+### Install Loom
+
+Loom can be downloaded [here](https://github.com/OPEnSLab-OSU/Loom). (it is downloaded separately from the other dependencies as it is updated more regularly)
 
 ## **Optional Configuration**
 
