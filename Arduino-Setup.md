@@ -10,7 +10,9 @@
 - Follow Adafruit's [instructions](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/overview) on how to:
   - Add the Adafruit boards index (i.e. https://adafruit.github.io/arduino-board-index/package_adafruit_index.json)
   - Install Adafruit boards
-    - Make sure to install the Adafruit SAMD Boards
+    - Make sure to install: 
+      - Arduino SAMD Boards (32-bits ARM Cortex-M0+)
+      - Adafruit SAMD Boards
   - Install drivers if on Windows 7
 
 ## **Install the Loom Dependencies**
