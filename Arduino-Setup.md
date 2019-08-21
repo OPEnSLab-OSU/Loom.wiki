@@ -7,7 +7,7 @@
 ## Install the Arduino IDE
 
 - Get and install the [Arduino IDE](https://www.arduino.cc/en/Main/Software)
-- Follow Adafruit's [instructions](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/overview) on how to:
+- Follow Adafruit's [instructions](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/setup) on how to:
   - Add the Adafruit boards index (i.e. https://adafruit.github.io/arduino-board-index/package_adafruit_index.json)
   - Install M0 board support
     - Arduino SAMD Boards (32-bits ARM Cortex-M0+)
