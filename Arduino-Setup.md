@@ -43,9 +43,9 @@ Or:
 - Right-click and use 7zip or equivalent to extract the folders (use "extract here")
 - Once all of the zip files have been extracted as folders, drag them all to the folder: `Documents/Arduino/libraries`
 
-### Install Loom
+### Restart IDE
 
-Loom can be downloaded [here](https://github.com/OPEnSLab-OSU/Loom). (it is downloaded separately from the other dependencies as it is updated more regularly)
+Restart Arduino for the libraries to refresh.
 
 ## **Optional Configuration**
 
