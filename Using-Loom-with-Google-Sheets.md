@@ -13,7 +13,7 @@ One of the common uses of Loom is to collect data and log it to a Google spreads
 Loom offers logging to Google Sheets via a few different methods: (unchecked if still in development)
 
 - [x] Ethernet
-- [ ] WiFi
+- [x] WiFi
 - [ ] 2G Cellular
 
 #### Ethernet
@@ -46,10 +46,17 @@ The ID is the string of characters after the `.../d/` and before the `/edit#...`
 
 Your device does not send data directly to the spreadsheet you just created, it actually has to send it to a Google App Script. This script will format the data correctly, add timestamps, and then add the data to a tab within your spreadsheet, both spreadsheet and tab specified by your device. 
 
-Adding this script is easy. From your spreadsheet, under the Tools menu, select Script Editor, which will open the script editor. If there is any code to start, delete it. Then paste the entirety of the [`Spreadsheet.gs`](https://github.com/OPEnSLab-OSU/Loom/tree/master/GoogleScript/Spreadsheet.gs) file into the editor. The provided script does not need any modification. Next you need to publish your script by:
+Adding this script is easy. From your spreadsheet under the Tools menu, select Script Editor:
 
-- Select **Publish** > **Deploy as Web App**
+- Select **Tools** > **Script Editor**
 
+This  will open the script editor. Delete any existing code in the editor. Then paste the entirety of the [`Spreadsheet.gs`](https://github.com/OPEnSLab-OSU/Loom/blob/develop/GoogleScript/Spreadsheet.gs) file into the editor. The provided script does not need any modification. Next you need to publish your script by:
+
+- Save **File** > **Save** 
+  - Give your script a name
+  - Select **Publish** > **Deploy as Web App**
+    - Note that you probably have to be the owner of the script to do this
+    - It seems if using a shared Google Drive, even if you create the script and are a managing account for the shared drive this might not work. To get around this, you might make the script in a managing account of the shared drive, and put the spreadsheet itself in the shared drive.
 - In the window that appears, set:
   - **Project version** to be **new**
   - **Execute app as** to be **Me (email)**
@@ -103,9 +110,7 @@ Information needed to run the example:
 - `<SCRIPT-ID>` with the ID of the script you added and published [previously](#add-script)
 - `<SHEET-ID>` with the ID of the Google Sheet you created [previously](#create-sheet)
 - `<TAB-NAME>` with the name of the tab you want to create (if does not already exist) and log to
-- `<DEVICE-NAME>` a string or number representing the device that will be logging
-
-This infomation will be put into the `config.h` configuration file.
+- This infomation will be put into the `config.h` configuration file.
 
 Once the code compiles, upload it, open the Serial monitor an see if everything works properly. If so go continue to the next step, if not, review the previous steps
 
@@ -113,3 +118,6 @@ Once the code compiles, upload it, open the Serial monitor an see if everything 
 
 Once you've made it this far, you should be able to run the example code to get data logged to your spreadsheet. Now you can tailor your device and the code to fit your project. Our [Quick Start Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start) and the code [Documentation](https://openslab-osu.github.io/Loom/html) are likely good resources to start with to do this.
 
+## Notes
+
+If the data set being sent to the Google sheet changes, the script should be able to detect the change and create a new header. However, if you delete the contents of the sheet, but not the tab itself, there is a possibility that a different data set will not be uploaded. To address this, if you want to empty a sheet tab, delete the tab, rather than just deleting the contents.
