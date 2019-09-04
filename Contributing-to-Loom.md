@@ -458,23 +458,56 @@ At the top of the "Loom_Module_Factory.h" file, there are a number of `#includes
 
 The includes are sorted into similar types, determine where you class fits best and add the include at the end of that list.
 
-### Loom_Module_Factory.cpp
+**Lookup Table**
 
 The `Factory` also makes use of a lookup table to associate strings representing a module's name (this string is what is provided in a Json configuration to specify which module to instantiate), the constructor for the module, and a sort type enum value, all combined into a struct. The elements of the array are in the form:
 
 ```cpp
-{<class-name>,			Construct<class-name>,		ModuleSortType::<sort-type> },
+{<class-name>,			Construct<class-name>,		ConstructDefault<class-name> },
 ```
 
 **Example:**
 
 ```cpp
-{"Loom_TSL2591",			Construct<Loom_TSL2591>,		ModuleSortType::Sensor },
+{"Loom_TSL2591",			Construct<Loom_TSL2591>,		ConstructDefault<Loom_TSL2591> },
 ```
 
-Available `ModuleSortType` options can be found in the "Loom_Module_Factory.h" file 
+However, Loom is large enough that you cannnot compile it with support for all modules at once. Instead, the factory's lookup table was fragmented into togglable sections that are selected at compile time, giving you control over what features are enabled and thus how much flash storage Loom takes up.
 
-The array is sorted into similar types, determine where you class fits best and add the include at the end of that section.
+**.ino Factory Construction:**
+
+To build the factory according to some settings, you make a global LoomFactory instance in your .ino file and provide a pointer to it to the Loom manager:
+
+```cpp
+#include <Loom.h>
+
+// Set enabled modules
+LoomFactory<
+	Enable::Internet::All,
+	Enable::Sensors::Enabled,
+	Enable::Radios::Disabled,
+	Enable::Actuators::Disabled,
+	Enable::Max::Disabled
+> ModuleFactory{};
+
+LoomManager Loom{ &ModuleFactory };
+```
+
+**Factory Construction Options:**
+
+| Option    | Possible Settings             |
+| --------- | ----------------------------- |
+| Internet  | All, WiFi, Ethernet, Disabled |
+| Sensors   | Enabled, Disabled             |
+| Radios    | Enabled, Disabled             |
+| Actuators | Enabled, Disabled             |
+| Max       | Enabled, Disabled             |
+
+Disabled features that you do not need to save space.
+
+**Adding to the Factory:**
+
+Within the `namespace Include`, find the tuple variable(s) that your module fit in. If it is always relevant, it might go in `Common`. The only time to put a struct for you module in multiple locations here is if they are different blocks that will never be simultaneously enabled, such as the different internet options.
 
 ### Multiplexer.h (for I2C sensors)
 
