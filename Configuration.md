@@ -122,5 +122,15 @@ LoomFactory<
 LoomManager Loom{ &ModuleFactory };
 ```
 
-This specifies what modules the factory can create, not that it will necessarily create all of these in setup. If you specify a module in the configuration that Loom supports but is not in the lookup table in the way you specified the factory, it will not be created. Thus, the settings you specify the factory to have should reflect what you want to have modules for, as this can only be set before compiling and cannot be changed at runtime. Even if you load a different configuration in the middle of operation, it will still be constrained to the modules the factory was compiled to have access to. 
+This specifies what modules the factory can create, not that it will necessarily create all of these in setup. If you specify a module in the configuration that Loom supports but is not in the lookup table in the way you specified the factory, it will not be created. Thus, the settings you specify the factory to have should reflect what you want to have modules for, as this can only be set before compiling and cannot be changed at runtime. Even if you load a different configuration in the middle of operation, it will still be constrained to the modules the factory was compiled to have access to. Disabled features that you do not need to save space.
+
+**Factory Construction Options:**
+
+| Option    | Possible Settings             |
+| --------- | ----------------------------- |
+| Internet  | All, WiFi, Ethernet, Disabled |
+| Sensors   | Enabled, Disabled             |
+| Radios    | Enabled, Disabled             |
+| Actuators | Enabled, Disabled             |
+| Max       | Enabled, Disabled             |
 
