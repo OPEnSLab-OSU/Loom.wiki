@@ -40,6 +40,8 @@ The external .h file options are preferred, either of these two versions is fine
 
 See the [documentation](https://openslab-osu.github.io/Loom/html) or source code (.h files) for valid module parameter.
 
+For a more in depth explanation of using and buiding the configuration see this [page](https://github.com/OPEnSLab-OSU/Loom/wiki/Configuration).
+
 #### Including configuration 
 
 As shown in the example, include a configuration like so:
