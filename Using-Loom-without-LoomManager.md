@@ -5,7 +5,7 @@ While we try to maintain full functionality of Loom without the use of the manag
 However, we do see two cases in which one might want to forgo the use of the LoomManager. These are either:
 
 - You want a high degree of customizability and management beyond what the LoomManager provides. In this case, it assumed that you know what you are doing, and minimal support is provided.
-- You want a simple and constitent way to instantiate and interact with the LoomModules. We see this as a way one might use one or more of the LoomModules for basic testing, or for use in a primarily non-Loom project. 
+- You want a simple and consistent way to instantiate and interact with the LoomModules. We see this as a way one might use one or more of the LoomModules for basic testing, or for use in a primarily non-Loom project. 
 
 ### Example
 

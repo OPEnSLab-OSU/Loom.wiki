@@ -1,5 +1,23 @@
 In order for [Doxygen](http://www.doxygen.nl) to be able to generate documentation of the code, comments need to be in a particular format. There a are variety of supported styles of comments, so for consistency Loom follows a subset of these styles. The preferred way to comment typical elements of Loom code are detailed below
 
+## File Description
+
+At the top of each file, provide a description of its contents and some general information, in the following format:
+
+```cpp
+///////////////////////////////////////////////////////////////////////////////
+///
+/// @file				Filename
+/// @brief			Some short file description.
+/// @details		Even more file description can go here.
+/// @author			Author 1
+///	@author			Author 2
+/// @date				2019
+/// @copyright	GNU General Public License v3.0
+///
+///////////////////////////////////////////////////////////////////////////////
+```
+
 ## General Code
 
 ### Variable, Member, or Enum Description
@@ -20,12 +38,7 @@ int var;
 ```
 
 Alternatively, if there are several similar variables in sequence, they may be commented as such:
-```cpp
-int var1;			/// Description of var1
-int var2;			/// Description of var2
-int var3;			/// Description of var3
-```
-Or
+
 ```cpp
 int var1;			///< Description of var1
 int var2;			///< Description of var2
@@ -70,10 +83,10 @@ code		///< Detailed inline
 /// Brief description.
 /// Detailed description
 /// goes here.
-/// \param[in]			param1		Brief description of param1		
-/// \param[out]			param2		Brief description of param2
-/// \param[in,out]	param3		Brief description of param3
-/// \return		Brief description of return value
+/// @param[in]			param1		Brief description of param1		
+/// @param[out]			param2		Brief description of param2
+/// @param[in,out]	param3		Brief description of param3
+/// @return		Brief description of return value
 bool func(float param1, int& param2, char* param3);
 
 ```
@@ -181,30 +194,48 @@ Loom has a [configuration web app](https://github.com/OPEnSLab-OSU/Loomify) that
 
 ### Class Description
 
-Toward the top of each header file, immediately before the the class declaration, put text that matches the following format:
+Before each class declaration, put text that matches the following format:
 
 ```cpp
-// ### (<inheritFromModule>) | dependencies: [] | conflicts: []
-/// <Description of module>
-// ###
+///////////////////////////////////////////////////////////////////////////////
+///
+/// Some short class description.
+///
+/// A more detailed class description can go here.
+///
+/// @par Resources
+///	- [SomeLink](https://github.com/OPEnSLab-OSU/Loom)
+///
+/// @pre		Any preconditions noted here.
+/// @bug		Any bugs noted here.
+/// @warning	Provide any warnings
+///
+///////////////////////////////////////////////////////////////////////////////
+
 ```
 
-Angle brackets indicate a required field. Do not include them in your code.
+If there are not preconditions, bugs, or warnings, omit the tag.
 
-- **inheritFromModule**: The virtual class of which your module will inherit methods
-- Description **of** module: A short description of your module.
-
-#### Example found in Loom_OLED class.
+#### Example for Loom_Ethernet class.
 
 ```cpp
-// ### (LoomLogPlat) | dependencies: [] | conflicts: []
-/// OLED logging platform module.
-// ###
-class Loom_OLED : public LoomLogPlat
+///////////////////////////////////////////////////////////////////////////////
+///
+/// InternetPlat built off of SSLClient running over an Ethernet Featherwing.
+/// 
+/// @attention	Requires 7KB of free SRAM at runtime to use.
+///
+/// @par Resources
+/// - [Module Documentation](https://openslab-osu.github.io/Loom/html/class_loom___ethernet.html)
+/// - [Product Page: Adafruit Ethernet Featherwing](https://www.adafruit.com/product/3201)
+/// - [Dependency: EthernetLarge](https://github.com/OPEnSLab-OSU/EthernetLarge) OPEbS Lab fork of Arduino Ethernet library
+/// - [Dependency: SSLClient](https://github.com/OPEnSLab-OSU/SSLClient)
+///
+///////////////////////////////////////////////////////////////////////////////
+class Loom_Ethernet : public LoomInternetPlat
 {
-
-protected:
 ... /*rest of class code... */
+}
 ```
 
 ### Constructor
@@ -214,7 +245,7 @@ Immediately before the constructor for your class put text that matches the foll
 ```cpp
 /// <moduleName> module constructor.
 ///
-/// \param[<in,out>] <paramName> <paramDataType> | <paramValue> | <paramRange> | <Description of param>
+/// @param[<in,out>] <paramName> <paramDataType> | <paramValue> | <paramRange> | <Description of param>
 /// ...
 /// ...
 ```
@@ -232,9 +263,9 @@ Immediately before the constructor for your class put text that matches the foll
 ```cpp
 /// OLED module constructor.
 ///
-/// \param[in]	module_name	String | <"OLED"> | null | OLED module name
-/// \param[in]	enable_rate_filter	Bool | <true> | {true, false} | Whether or not to impose maximum update rate
-/// \param[in]	min_filter_delay	Int | <300> | [50-5000] | Minimum update delay, if enable_rate_filter enabled
+/// @param[in]	module_name	String | <"OLED"> | null | OLED module name
+/// @param[in]	enable_rate_filter	Bool | <true> | {true, false} | Whether or not to impose maximum update rate
+/// @param[in]	min_filter_delay	Int | <300> | [50-5000] | Minimum update delay, if enable_rate_filter enabled
 /// ...
 /// ...
 Loom_OLED(

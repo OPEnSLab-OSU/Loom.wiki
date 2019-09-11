@@ -212,7 +212,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ### MB1232 Sonar
 
-**Resources:** [MaxBoti Product Pagex](https://www.maxbotix.com/Ultrasonic_Sensors/MB1232.htm) | [MB1232 Datahsheet](https://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf)
+**Resources:** [MaxBoti Product Page](https://www.maxbotix.com/Ultrasonic_Sensors/MB1232.htm) | [MB1232 Datahsheet](https://www.maxbotix.com/documents/I2CXL-MaxSonar-EZ_Datasheet.pdf)
 
 **Dependencies:** None
 
@@ -465,7 +465,7 @@ The following Actuators are currently supported by Project Loom:
 - Latching
 - Switch up to 10A of resistive-load current at 120VAC, 5A at 240VAC.
 
-#### Neopixel
+### Neopixel
 
 **Resources:** [Adafruit Page](https://www.adafruit.com/category/168)
 
