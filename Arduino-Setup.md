@@ -42,4 +42,4 @@ The Arduino IDE editor is a bit limited, so if you want to use a different edito
 
 ## Loom Setup
 
-To setup Loom, see our Loom [Quick Start](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start#setup-arduino) guide.
+To setup Loom, see our [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation) guide.

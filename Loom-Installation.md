@@ -10,7 +10,7 @@ This guide is intended to help users with the typical usage of Loom.
 
 ## Setup Arduino
 
-If you haven't already, set up Arduino following our [IDE Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup).
+If you haven't already, set up Arduino following our [Arduino IDE Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup).
 
 ## Install Loom Library 
 

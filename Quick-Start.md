@@ -14,7 +14,7 @@ This guide is intended to help users with the typical usage of Loom.
 If you haven't already, set up Arduino following our following guides:
 
 - [IDE Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup) 
--  [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation)
+- [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation)
 
 ## Run an Example
 
