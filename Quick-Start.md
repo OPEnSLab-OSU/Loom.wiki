@@ -236,7 +236,7 @@ Is there hardware support or other feature you would like to add to Loom? Follow
 
 ## Basic Example
 
-The code for this example can also be found on [GitHub](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/BasicExample) or via the Arduino IDE (File > Examples > Loom > Basic) if you have Loom installed. 
+The code for this example can also be found on [GitHub](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Basic) or via the Arduino IDE (File > Examples > Loom > Basic) if you have Loom installed. 
 
 This is a basic example of specifying a configuration, including it, using the manager, parsing a config, and printing out analog data readings.
 
@@ -248,31 +248,34 @@ const char* json_config =
 #include "config.h"
 ;
 
-LoomManager Manager("Manager", "Loom", 1, 1, LoomManager::DeviceType::NODE, Verbosity::V_HIGH, Verbosity::V_LOW);
+// Set enabled modules
+LoomFactory<
+	Enable::Internet::Disabled,
+	Enable::Sensors::Enabled,
+	Enable::Radios::Disabled,
+	Enable::Actuators::Disabled,
+	Enable::Max::Disabled
+> ModuleFactory{};
+
+LoomManager Loom{ &ModuleFactory };
 
 void setup() 
-{
-  pinMode(LED_BUILTIN, OUTPUT); 
+{ 
+	Loom.begin_LED();
+	Loom.begin_serial(true);
+	Loom.parse_config(json_config);
+	Loom.print_config();
 
-  Serial.begin(115200);
-  while(!Serial);
-  delay(1000);
-
-  LPrintln("Initialized Serial!\n");
-
-  Manager.parse_config(json_config);
-  Manager.print_config();
-
-  LPrintln("\n ** Setup Complete ** ");
+	LPrintln("\n ** Setup Complete ** ");
 }
 
 void loop() 
 {
-  Manager.measure();
-  JsonObject tmp = Manager.package();
-  serializeJsonPretty(tmp, Serial);
-
-  delay(2000);
+	Loom.measure();
+	Loom.package();
+	Loom.display_data();
+	Loom.pause();
 }
+
 ```
 
