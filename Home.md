@@ -26,6 +26,7 @@
 - [Objectives](#objectives)
 - [Key Features](#key-features)
 - [Arduino Setup](#arduino-setup)
+- [Installing Loom](#installing-loom)
 - [Quick Start](#quick-start)
 - [Hardware Support](#hardware-support)
 - [Documentation](#documentation)
@@ -62,6 +63,10 @@ Loom is an ongoing multidisciplinary collaboration of the OPEnS Lab with a team 
 ## Arduino Setup
 
 [Arduino Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup)
+
+## Installing Loom
+
+ [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation)
 
 ## Quick Start
 
