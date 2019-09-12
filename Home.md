@@ -25,6 +25,7 @@
 - [Introduction](#introduction)
 - [Objectives](#objectives)
 - [Key Features](#key-features)
+- [Arduino Setup](#arduino-setup)
 - [Quick Start](#quick-start)
 - [Hardware Support](#hardware-support)
 - [Documentation](#documentation)
@@ -57,6 +58,10 @@ Loom is an ongoing multidisciplinary collaboration of the OPEnS Lab with a team 
 - Designed for extensibility
 - Variety of sensors and actuators supported 
 - Remote data logging to SD and internet in near real time
+
+## Arduino Setup
+
+[Arduino Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup)
 
 ## Quick Start
 
