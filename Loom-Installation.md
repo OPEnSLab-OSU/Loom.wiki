@@ -70,11 +70,11 @@ Arduino > Preferences
 ### Plug in your Feather M0 Board
 
 Connect a USB Micro Cable between your Feather M0 and Computer USB port
-PC:
-Select: Tools > Port > **COMx**
-Mac:
-Select: Tools > Port > **Feather M0**
-
+PC: 
+Select: Tools > Port > **COMx** 
+Mac: 
+Select: Tools > Port > **Feather M0** 
+ 
 ## Run an Example
 
 Start by compiling our Basic Loom examples (File > Examples > Loom > **Basic**) to ensure that it compiles. If not, review the previous steps.
