@@ -24,8 +24,8 @@
     
   - Install boards short instructions:
      - Open the Board Manager by navigating to Tools->Board->'Boards Manager' 
-     - Install Arduino SAMD Boards Support (version 1.6.11 or later), by typing Arduino SAMD in the top search bar. Click install on the entry named "Arduino SAMD Boards (32-bits ARM Cortex-M0+)"
-     - Install Adafruit SAMD Package to add board file definitions. Type Arduino SAMD in the top search bar. Click install on the entry named "Adafruit SAMD Boards". The description of the package should mention support for feather M0
+     - Install Arduino SAMD Boards Support (version 1.6.11 or later), by typing **Arduino SAMD** in the top search bar. Click install on the entry named "Arduino SAMD Boards (32-bits ARM Cortex-M0+)"
+     - Install Adafruit SAMD Package to add board file definitions. Type **Adafruit SAMD** or **feather** in the top search bar. Click install on the entry named "Adafruit SAMD Boards". The description of the package should mention support for feather M0
      
       - Close the board's manager and restart the IDE
       - Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
