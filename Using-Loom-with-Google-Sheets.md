@@ -101,7 +101,7 @@ You can then copy the URL you formed and paste it into a browser search bar. If 
 
 Once you have setup the sheet and script and have tested them, the remaining work is on the Loom device. You will probably want to start with a basic example to make sure the can get data from the device to the spreadsheet before adding more sensors and other functionality. 
 
-Our [`GoogleSheetsSimple`](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Publishing%20Platforms/GoogleSheetsSimple) is good starting example. Open it in the Arduino IDE
+Our [`GoogleSheetsWiFi`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsWiFi) or  [`GoogleSheetsEthernet`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsEthernet) are good starting examples. Open it in the Arduino IDE
 
 Information needed to run the example:
 
