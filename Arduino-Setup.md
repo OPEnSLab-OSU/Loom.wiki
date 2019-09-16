@@ -53,7 +53,7 @@ Connect a USB Micro Cable between your Feather M0 and computer USB port, then se
 **PC**: Select: Tools > Port > **COMx** 
 **Mac**: Select: Tools > Port > **Feather M0** 
 
-## Optional Configuration**
+## Optional Configuration
 
 #### **Using an External Editor**
 
