@@ -60,22 +60,18 @@ Select: Tools > Board > **Adafruit Feather M0**
 
 ### Turn on Verbose output for Upload
 
-PC:
-File > Preferences
-
-MAC:
-Arduino > Preferences
+**PC**: File > Preferences
+**Mac**: Arduino > Preferences
 
 **Show Verbose output during**: [check the upload box only]
 
 ### Plug in your Feather M0 Board
 
-Connect a USB Micro Cable between your Feather M0 and Computer USB port
-PC: 
-Select: Tools > Port > **COMx** 
-Mac: 
-Select: Tools > Port > **Feather M0** 
- 
+Connect a USB Micro Cable between your Feather M0 and computer USB port, then select your device via:
+
+**PC**: Select: Tools > Port > **COMx** 
+**Mac**: Select: Tools > Port > **Feather M0** 
+
 ## Run an Example
 
 ### Select Board
@@ -86,12 +82,10 @@ Select: Tools > Port > **Feather M0**
 
 ### Compile
 
-Start by compiling on of the Loom examples (File > Examples > Loom >) to ensure that it compiles. If not, review the previous steps.
-Start by compiling our Basic Loom examples (File > Examples > Loom > **Basic**) to ensure that it compiles. If not, review the previous steps.
-Once the Basic example is open, click checkbox icon "Verify" in top.
-It will take several minuets to compile. 
-You should get white-color font text readout mentioning a successful compilation and x% memory used.
-You may disregard orange-color warning text regarding nRF
+- Start by compiling our Basic Loom examples (File > Examples > Loom > **Basic**) to ensure that it compiles. If not, review the previous steps.
+  - Once the Basic example is open, click checkbox icon "Verify" in top. (This may take several minutes to compile, this is to be expected) 
+  - You should get white-color font text readout mentioning a successful compilation and x% memory used.
+  - *Note: may disregard orange-color warning text regarding nRF*
 
 ## Update Feather M0 WiFi Firmware
 
