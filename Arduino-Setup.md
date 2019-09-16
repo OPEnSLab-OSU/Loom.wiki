@@ -1,6 +1,7 @@
 ## Table of Contents
 
 - [Install the Arduino IDE](#install-the-arduino-ide)
+- [Select Board](#select-board)
 - [Optional Configuration](#optional-configuration)
 - [Loom Setup](#loom-setup)
 
@@ -32,7 +33,27 @@
      
   - Install drivers if on Windows 7
 
-## **Optional Configuration**
+## Select Board
+
+### Set your Board Profile to the Feather M0
+
+Select: Tools > Board > **Adafruit Feather M0**
+
+### Turn on Verbose output for Upload
+
+**PC**: File > Preferences
+**Mac**: Arduino > Preferences
+
+**Show Verbose output during**: [check the upload box only]
+
+### Plug in your Feather M0 Board
+
+Connect a USB Micro Cable between your Feather M0 and computer USB port, then select your device via:
+
+**PC**: Select: Tools > Port > **COMx** 
+**Mac**: Select: Tools > Port > **Feather M0** 
+
+## Optional Configuration**
 
 #### **Using an External Editor**
 
@@ -42,4 +63,4 @@ The Arduino IDE editor is a bit limited, so if you want to use a different edito
 
 ## Loom Setup
 
-To setup Loom, see our [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation) guide.
+To setup Loom, see our [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation).

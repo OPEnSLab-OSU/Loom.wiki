@@ -54,24 +54,6 @@ Or:
 
 Restart Arduino for the libraries to refresh.
 
-### Set your Board Profile to the Feather M0
-
-Select: Tools > Board > **Adafruit Feather M0**
-
-### Turn on Verbose output for Upload
-
-**PC**: File > Preferences
-**Mac**: Arduino > Preferences
-
-**Show Verbose output during**: [check the upload box only]
-
-### Plug in your Feather M0 Board
-
-Connect a USB Micro Cable between your Feather M0 and computer USB port, then select your device via:
-
-**PC**: Select: Tools > Port > **COMx** 
-**Mac**: Select: Tools > Port > **Feather M0** 
-
 ## Run an Example
 
 ### Select Board
