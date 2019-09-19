@@ -28,6 +28,7 @@
 - [Arduino Setup](#arduino-setup)
 - [Installing Loom](#installing-loom)
 - [Quick Start](#quick-start)
+-  [Common Pin Allocations](#common-pin-allocations)
 - [Hardware Support](#hardware-support)
 - [Documentation](#documentation)
 - [Contributing](#contributing)
@@ -71,6 +72,10 @@ Loom is an ongoing multidisciplinary collaboration of the OPEnS Lab with a team 
 ## Quick Start
 
  [Quick Start Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start)
+
+## Common Pin Allocations
+
+[Common Pin Allocations](https://github.com/OPEnSLab-OSU/Loom/wiki/Common-Pin-Allocations)
 
 ## Hardware Support
 
