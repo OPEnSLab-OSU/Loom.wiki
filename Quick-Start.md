@@ -8,6 +8,7 @@ This guide is intended to help users with the typical usage of Loom.
 - [Adapting Examples](#adapting-examples)
 - [Contributing  to Loom](#contributing-to-loom)
 - [Basic Example](#basic-example)
+- [Tips](#tips)
 
 ## Setup
 
@@ -279,3 +280,26 @@ void loop()
 
 ```
 
+## Tips
+
+Many of the following tips can also be found in more detail on Adafruit's [Using with Arduino IDE](Using with Arduino IDE) guide.
+
+- Setting the IDE to verbose upload may be useful to make sure the IDE is searching for and then uploading to the board:
+
+  - **PC**: File > Preferences
+  - **Mac**: Arduino > Preferences
+  - **Show Verbose output during**: check the upload box
+
+- Make sure the board profile is correct:
+
+  - Select: Tools > Board > **Adafruit Feather M0**
+
+- Make sure your board is selected:
+
+  - Connect a USB Micro Cable between your Feather M0 and computer USB port, then select your device via:
+  - **PC**: Select: Tools > Port > **COMx** 
+  - **Mac**: Select: Tools > Port > **Feather M0** 
+
+- Open the Serial Monitor to view any output the board is printing:
+  - Click magnifying glass icon or **Tools > Serial Monitor**
+- If the board seems to be frozen, the IDE says "Uploading to I\O board", or if the last program involved sleep, double tapping the reset button will 
