@@ -1,4 +1,4 @@
-One of the common uses of Loom is to collect data and log it to a Google spreadsheet. The are not many hardware requirements, and while the software / Google sheet setup process has several steps, none are particularly difficult or time consuming.
+One of the common uses of Loom is to collect data and log it to a Google spreadsheet. The are not many hardware requirements, and while the software / Google sheet setup process has several steps, they are fairly short and easy.
 
 ## Table of Contents
 
@@ -111,6 +111,23 @@ Information needed to run the example:
 - `<SHEET-ID>` with the ID of the Google Sheet you created [previously](#create-sheet)
 - `<TAB-NAME>` with the name of the tab you want to create (if does not already exist) and log to
 - This infomation will be put into the `config.h` configuration file.
+
+The object in the configuration for the Google sheets module looks like the following:
+
+```json
+{
+	'name':'GoogleSheets',							// Google Sheets module
+	'params':[
+	'Goog',															// Name of the module (not necessary to change unless you need to distinguish between multiple GoogleSheets modules) 
+	7002,																// Ethernet:7001, WiFi:7002
+  '/macros/s/<your-script-id>/exec',	// Script ID
+  '<your-sheet-id>',									// Sheet ID
+  true,																// True write to tab matching name of device, false to use tab name specified in next parameter
+  '<your-tab-name>',									// Tab name to write to if previous parameter is false
+]
+```
+
+The parameters in `<brackets>` are values that you will need to provide	
 
 Once the code compiles, upload it, open the Serial monitor an see if everything works properly. If so go continue to the next step, if not, review the previous steps
 
