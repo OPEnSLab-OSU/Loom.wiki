@@ -86,4 +86,4 @@ If you are using an Adafruit Feather M0 WiFi board, you will want to update the 
 
 ## Usage
 
-For details on Loom usage, see our [Quick Start Guide](https://github.com/OPEnSLab-OSU/Loom/wiki#quick-start).
+For details on Loom usage, see our [Quick Start Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start).

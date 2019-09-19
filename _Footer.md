@@ -1,4 +1,4 @@
-[Loom Wiki Home](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start)
+[Loom Wiki Home](https://github.com/OPEnSLab-OSU/Loom/wiki)
 •
 [Code](https://github.com/OPEnSLab-OSU/Loom)
 • 
