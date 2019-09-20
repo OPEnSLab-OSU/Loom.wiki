@@ -28,7 +28,7 @@
 - [Arduino Setup](#arduino-setup)
 - [Installing Loom](#installing-loom)
 - [Quick Start](#quick-start)
--  [Common Pin Allocations](#common-pin-allocations)
+- [Common Pin Allocations](#common-pin-allocations)
 - [Hardware Support](#hardware-support)
 - [Documentation](#documentation)
 - [Contributing](#contributing)

@@ -54,6 +54,10 @@ Or:
 
 Restart Arduino for the libraries to refresh.
 
+### Note
+
+If you are having issues compiling, make sure none of the library folder contain a a folder of the same name. If so, move the contents of the nested folder into the outer folder. 
+
 ## Run an Example
 
 ### Select Board
