@@ -42,6 +42,7 @@ Select: Tools > Board > **Adafruit Feather M0**
 ### Turn on Verbose output for Upload
 
 **PC**: File > Preferences
+
 **Mac**: Arduino > Preferences
 
 **Show Verbose output during**: [check the upload box only]
@@ -51,6 +52,7 @@ Select: Tools > Board > **Adafruit Feather M0**
 Connect a USB Micro Cable between your Feather M0 and computer USB port, then select your device via:
 
 **PC**: Select: Tools > Port > **COMx** 
+
 **Mac**: Select: Tools > Port > **Feather M0** 
 
 ## Optional Configuration
