@@ -5,6 +5,18 @@
 - [Optional Configuration](#optional-configuration)
 - [Loom Setup](#loom-setup)
 
+## Quick Setup
+
+If you are using a Mac, we have an (in development) install script to speed up this process by installing Loom, Loom's dependencies, Arduino cores, and relevant board profiles. 
+
+You can execute the script by running the following command in Terminal:
+
+```
+curl -fsSL https://raw.githubusercontent.com/OPEnSLab-OSU/Loom/master/setup/setup.sh | sh
+```
+
+Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/main/software).
+
 ## Install the Arduino IDE
 
 - Download and install the latest version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software)
