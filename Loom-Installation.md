@@ -49,14 +49,20 @@ Or:
 - Select all of the zip folders
 - Right-click and use 7zip or equivalent to extract the folders (use "extract here")
 - Once all of the zip files have been extracted as folders, drag them all to the folder: `Documents/Arduino/libraries`
+  - Note: copying does not always seem to work, while dragging the folders does
 
 ### Restart IDE
 
 Restart Arduino for the libraries to refresh.
 
-### Note
+### Notes / Troubleshooting
 
-If you are having issues compiling, make sure none of the library folder contain a a folder of the same name. If so, move the contents of the nested folder into the outer folder. 
+If you are having issues compiling, make sure you extracted the libraries correctly:
+
+- None of the library folders should contain a a folder of the same name. If so (which can often be identified when compiling if Arduino reports that the library is missing), move the contents of the nested folder into the outer folder of the same name, and delete the now empty folder. 
+- You should not end up with a folder named "All_Dependencies" in the Arduino/libraries folder. You want the all of the individual library folders to be present in Arduino/libraries.
+
+If you already had Arduino and some libraries installed, it is possible that you have some of the Loom dependencies already, and if they were name slightly differently (e.g. `<library-name>-master` and `<library_name>` ) the new library will not have replaced the old one. If this happens, delete the older version of the library (unless you were specifically modifying said library, in which case, delete the new copy)
 
 ## Run an Example
 
@@ -75,7 +81,7 @@ If you are having issues compiling, make sure none of the library folder contain
 
 ## Update Feather M0 WiFi Firmware
 
-If you are using an Adafruit Feather M0 WiFi board, you will want to update the firmware to be able to use SSL  (used for Google Sheets and Spool). To do this:
+If you are using an **Adafruit Feather M0 WiFi** board (this step is not relevant to non-WiFi Feathers), you will want to update the firmware to be able to use SSL  (used for Google Sheets and Spool). To do this:
 
 - Open the `WiFiFirmwareUpdater` example from the File > Examples > Loom menu in the Arduino IDE
 - Make sure in the Tools > Board menu, that "Adafruit Feather M0" is selected
