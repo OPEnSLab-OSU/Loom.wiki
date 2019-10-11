@@ -4,7 +4,7 @@ This guide is intended to help users with the typical usage of Loom.
 
 - [Setup Arduino](#setup-arduino)
 - [Install Loom Library](#install-loom-library)
-- [Install the Loom Dependencies](install-the-loom-dependencies)
+- [Install the Loom Dependencies](#install-the-loom-dependencies)
 - [Run an Example](#run-an-example)
 - [Update Feather M0 WiFi Firmware](#update-feather-m0-wifi-irmware)
 - [Usage](#usage)
