@@ -335,9 +335,15 @@ Pure virtual methods are similar to virtual methods (denoted by a leading `virtu
 
 ## Code that Needs to be Updated
 
-While Loom aims to keep the number of locations in code that need to be editted with the addition of a new module to a minumum, there are a few locations outside of your new module files that will need to be updated. These are mostly adding elements for your module to enums and arrays.
+While Loom aims to keep the number of locations in code that need to be edited with the addition of a new module to a minimum, there are a few locations outside of your new module files that will need to be updated. These are mostly adding elements for your module to enums and arrays.
 
 Described below are the locations in the code, and what you should add.
+
+### External Dependencies
+
+If your code depends on a third-party library that is not already included in the Loom dependencies, you will need to add this library to the installation process. There are two places where Loom keeps track of dependencies:
+* *Loom_Auxiliary* (https://github.com/OPEnSLab-OSU/Loom_Auxiliary) This repository contains two places where dependencies are tracked: The [Dependencies_Individual folder](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/tree/master/Dependencies/Dependencies_Individual) and the [All_Dependencies.zip](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip) file. Please ensure both have a copy of any third-party libraries your code references (or let a Loom developer know that they need updating).
+* *Loom Dependencies Script* (https://github.com/OPEnSLab-OSU/Loom/tree/master/setup) This script downloads dependencies automatically using the name of the library (stored in [library_list.txt](https://github.com/OPEnSLab-OSU/Loom/blob/master/setup/library_list.txt)) or a GitHub link (stored in [library_list2.txt](https://github.com/OPEnSLab-OSU/Loom/blob/master/setup/library_list.txt)). If your library is in the Arduino Library Manager, add the name of the library (found in the `library.properties` file in the library itself) to `library_list.txt`. If not, add a GitHub link to `library_list2.txt`.
 
 ### Loom.h
 
