@@ -191,7 +191,7 @@ Loom has a few secondary managers that are `LoomModules` specialized to managing
 - Sleep manager
 - Multiplexer
 
-See the [Secondary Managers](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Secondary_Managers.md) readme for details on their usage.
+See the [Secondary Managers](https://github.com/OPEnSLab-OSU/Loom/wiki/Secondary-Managers) wiki page for details on their usage.
 
 ### Printing to Serial
 
