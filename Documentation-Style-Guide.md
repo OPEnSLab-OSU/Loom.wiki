@@ -188,6 +188,38 @@ statement2;			// comment 2
 statement3;			// comment 3
 ```
 
+## If statements
+
+Prefer the conditional operator for short, binary control flow:
+```cpp
+(condition) ? [true outcome] : [false outcome] ;
+```
+
+Prefer indentation style if/else statement if outcome body is a single line
+```cpp
+if(condition)
+    [True Outcome]
+else
+    [False Outcome]
+```
+
+Never return from within an if statement. Instead, initialize a variable of return type as base case, assign within logic body, and return the placeholder.
+```cpp
+type exampleFunction(type arg1, type arg2) {
+    type placeholder = baseCase;
+    
+    if(arg1) {
+        if(arg2)
+            placeholder = value1;
+        else
+            placeholder = value2;
+    } else
+        placeholder = value3;
+
+    return placeholder;
+}
+```
+
 ## Configurator Documentation
 
 Loom has a [configuration web app](https://github.com/OPEnSLab-OSU/Loomify) that will output device configuration's based on user input to a graphical user interface. In order for any new classes to appear as options (automatically) in the configurator, the class must follow specific documentation described below.
