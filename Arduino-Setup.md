@@ -22,7 +22,8 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
 - Download and install the latest version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software)
   
 - NOTE: If installing on Linux see the official [Linux install guide](https://www.arduino.cc/en/Guide/Linux) 
-  
+- NOTE: If installing on Windows 8.1 or 10, download it from the Microsoft Store 
+
 - Start the IDE and navigate to File->Preferences (Windows/Linux), Arduino->Preferences (MacOS/OSX)
   - Find "Additional Boards Manager URLs" dialog box and copy/paste the following url: 
 
