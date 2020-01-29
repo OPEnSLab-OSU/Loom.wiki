@@ -24,7 +24,7 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
 - NOTE: If installing on Linux see the official [Linux install guide](https://www.arduino.cc/en/Guide/Linux) 
 - NOTE: If installing on Windows 8.1 or 10, download it from the [Microsoft Store](https://www.microsoft.com/en-us/p/arduino-ide/9nblggh4rsd8?ocid=badge&rtc=1&activetab=pivot:overviewtab)
 
-- Start the IDE and navigate to File->Preferences (Windows/Linux), Arduino->Preferences (MacOS/OSX)
+- **Start the IDE and navigate to File->Preferences (Windows/Linux), Arduino->Preferences (MacOS/OSX)**
   - Find "Additional Boards Manager URLs" dialog box and copy/paste the following url: 
 
     `https://adafruit.github.io/arduino-board-index/package_adafruit_index.json`
@@ -39,7 +39,7 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
   - Install boards short instructions:
      - Open the Board Manager by navigating to Tools->Board->'Boards Manager' 
      - Install Arduino SAMD Boards Support (version 1.6.11 or later), by typing **Arduino SAMD** in the top search bar. Click install on the entry named "Arduino SAMD Boards (32-bits ARM Cortex-M0+)"
-     - Install Adafruit SAMD Package to add board file definitions. Type **Adafruit SAMD** or **feather** in the top search bar. Click install on the entry named "Adafruit SAMD Boards". The description of the package should mention support for feather M0
+     - Install Adafruit SAMD Package to add board file definitions. Type **Adafruit SAMD** or **feather** in the top search bar. Click install on the entry named "Adafruit SAMD Boards". (Make sure the version is 1.5.7: not 1.5.9) The description of the package should mention support for feather M0
      
       - Close the board's manager and restart the IDE
       - Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
