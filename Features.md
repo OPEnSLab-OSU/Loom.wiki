@@ -1,10 +1,15 @@
-This guide details the typical usage of Loom's secondary managers.
+The Loom library strives to be your one stop shop for embedded device rapid prototyping and design. Detailed below is a comprehensive list of features Loom offers, as well as a usage overview, stability, and links to our comprehensive documentation.
 
 ## Table of Contents
 
+- [**Sub-Managers**](#Sub-Managers)
 - [Interrupt Manager](#interrupt-manager)
 - [Sleep Manager](#sleep-manager)
 - [Multiplexer](#multiplexer)
+
+# Sub-Managers
+
+While there will always be variation in functionality from device to device, there are some operations which are inherent to any embedded system, and for those we have created Sub-Managers, to take as much guesswork as possible out of the process of managing them.
 
 ## Interrupt Manager
 
