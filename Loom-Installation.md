@@ -18,18 +18,18 @@ If you haven't already, set up Arduino following our [Arduino IDE Setup Guide](h
 Get the Loom code from here on [GitHub](https://github.com/OPEnSLab-OSU/Loom) (the large green button)
 
 - If you intend to contribute to Loom you will probably want to clone the library
-- Otherwises you can just download the zip folder
+- Otherwise, you can just download the zip folder
   - Use the Arduino IDE > Sketch > Include Library > Add .ZIP Library… to add the downloaded library
 
 ## **Install the Loom Dependencies**
 
-The Loom dependecies are provided [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/tree/master/Dependencies). You may want to download all of the auxiliary files, in which case you can press the green 'Download' on the main page of the [Loom_Auxiliary repository](https://github.com/OPEnSLab-OSU/Loom_Auxiliary).
+The Loom dependencies are provided [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/tree/master/Dependencies). You may want to download all of the auxiliary files, in which case you can press the green 'Download' on the main page of the [Loom_Auxiliary repository](https://github.com/OPEnSLab-OSU/Loom_Auxiliary).
 
 If you download a zip file of that repository, unzip it and then unzip the files in the dependencies folder. The unzipped folders should be moved to the Arduino libraries folder (follow Arduino's [guide](https://www.arduino.cc/en/guide/libraries) for more details on this process). Alternatively, if you just need the dependencies you can download just a zip of the dependencies [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip)
 
 **Mac/Linux**
 
-Either: *(assuming Loom_Auxiliary folder was downloaded to Downloads folder and is unzipped)*
+Either: *(assuming Loom_Auxiliary folder was downloaded to the Downloads folder and is unzipped)*
 
 - Find the 'extract_libraries.sh' script from the 'Arduino_and_Loom_Setup' folder from the 'Loom_Auxiliary' download
 - Open Terminal
@@ -49,7 +49,7 @@ Or:
 - Select all of the zip folders
 - Right-click and use 7zip or equivalent to extract the folders (use "extract here")
 - Once all of the zip files have been extracted as folders, drag them all to the folder: `Documents/Arduino/libraries`
-  - Note: copying does not always seem to work, while dragging the folders does
+  - Note: copying does not always seem to work while dragging the folders does
 
 ### Restart IDE
 
@@ -59,10 +59,10 @@ Restart Arduino for the libraries to refresh.
 
 If you are having issues compiling, make sure you extracted the libraries correctly:
 
-- None of the library folders should contain a a folder of the same name. If so (which can often be identified when compiling if Arduino reports that the library is missing), move the contents of the nested folder into the outer folder of the same name, and delete the now empty folder. 
-- You should not end up with a folder named "All_Dependencies" in the Arduino/libraries folder. You want the all of the individual library folders to be present in Arduino/libraries.
+- None of the library folders should contain a folder of the same name. If so (which can often be identified when compiling if Arduino reports that the library is missing), move the contents of the nested folder into the outer folder of the same name, and delete the now empty folder. 
+- You should not end up with a folder named "All_Dependencies" in the Arduino/libraries folder. You want all of the individual library folders to be present in Arduino/libraries.
 
-If you already had Arduino and some libraries installed, it is possible that you have some of the Loom dependencies already, and if they were name slightly differently (e.g. `<library-name>-master` and `<library_name>` ) the new library will not have replaced the old one. If this happens, delete the older version of the library (unless you were specifically modifying said library, in which case, delete the new copy)
+If you already had Arduino and some libraries installed, it is possible that you have some of the Loom dependencies already, and if they were named slightly differently (e.g. `<library-name>-master` and `<library_name>` ) the new library will not have replaced the old one. If this happens, delete the older version of the library (unless you were specifically modifying said library, in which case, delete the new copy)
 
 ## Run an Example
 
@@ -75,7 +75,7 @@ If you already had Arduino and some libraries installed, it is possible that you
 ### Compile
 
 - Start by compiling our Basic Loom examples (File > Examples > Loom > **Basic**) to ensure that it compiles. If not, review the previous steps.
-  - Once the Basic example is open, click checkbox icon "Verify" in top. (This may take several minutes to compile, this is to be expected) 
+  - Once the Basic example is open, click the checkbox icon "Verify" in the top. (This may take several minutes to compile, this is to be expected) 
   - You should get white-color font text readout mentioning a successful compilation and x% memory used.
   - *Note: may disregard orange-color warning text regarding nRF*
 
@@ -90,7 +90,7 @@ If you are using an **Adafruit Feather M0 WiFi** board (this step is not relevan
 - From the Tools menu in the Arduino IDE, select "WiFi101 / WiFiNINA Firmware Updater"
 - In the window that opens:
   - Section 1: Select your board from the list
-  - Section 2: Select the "WINC1501 Model B (19.6.1) (Arduino/Genuino MKR1000)" from the drop down menu
+  - Section 2: Select the "WINC1501 Model B (19.6.1) (Arduino/Genuino MKR1000)" from the drop-down menu
   - Section: Click the "Update Firmware" button
 - Once complete, your WiFi firmware has been updated
 
