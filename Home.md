@@ -54,13 +54,13 @@ Loom is an ongoing multidisciplinary collaboration of the OPEnS Lab with a team 
 ## Features
 
 Loom's feature rich ecosystem provides automation and management of many device sub-systems, so you can spend more time designing functionality and less time troubleshooting individual features. Some of Loom's core features include:
-- Run time/dynamic [configuration with JSON]() allows on-the-fly or in-the-field changes to your device
+- Run time/dynamic [configuration with JSON](https://github.com/OPEnSLab-OSU/Loom/wiki/Configuration) allows on-the-fly or in-the-field changes to your device
 - Robust [data logging]() to a variety of platforms including on board SD, OLED and google sheets
 - Manage a [network of devices]() allowing for coverage of more area
 - Never miss a measurement by adding real time reactivity with [interrupts](https://github.com/OPEnSLab-OSU/Loom/wiki/Features#interrupt-manager)
-- Ensure your devices survive all season and never waste an amp with our suite of [low power modes and sleep solutions]()
+- Ensure your devices survive all season and never waste an amp with our suite of [low power modes and sleep solutions](https://github.com/OPEnSLab-OSU/Loom/wiki/Features#sleep-manager)
 
-Find a comprehensive list and deeper dives into individual features [here]()
+Find a comprehensive list and deeper dives into individual features [here](https://github.com/OPEnSLab-OSU/Loom/wiki/Features)
 
 ## Arduino Setup
 
