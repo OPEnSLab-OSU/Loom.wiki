@@ -12,7 +12,7 @@ At the top of each file, provide a description of its contents and some general 
 /// @details		Even more file description can go here.
 /// @author			Author 1
 ///	@author			Author 2
-/// @date				2019
+/// @date				2020
 /// @copyright	GNU General Public License v3.0
 ///
 ///////////////////////////////////////////////////////////////////////////////
