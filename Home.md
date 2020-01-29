@@ -57,7 +57,7 @@ Loom's feature rich ecosystem provides automation and management of many device 
 - Run time/dynamic [configuration with JSON]() allows on-the-fly or in-the-field changes to your device
 - Robust [data logging]() to a variety of platforms including on board SD, OLED and google sheets
 - Manage a [network of devices]() allowing for coverage of more area
-- Never miss a measurement by adding real time reactivity with [interrupts]()
+- Never miss a measurement by adding real time reactivity with [interrupts](https://github.com/OPEnSLab-OSU/Loom/wiki/Features#interrupt-manager)
 - Ensure your devices survive all season and never waste an amp with our suite of [low power modes and sleep solutions]()
 
 Find a comprehensive list and deeper dives into individual features [here]()
