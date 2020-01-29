@@ -19,13 +19,13 @@ If you haven't already, set up Arduino following our following guides:
 
 ## Run an Example
 
-Start by compiling on of the Loom examples (File > Examples > Loom >) to ensure that it compiles. If not, review the guides linked in the above seciton.
+Start by compiling one of the Loom examples (File > Examples > Loom >) to ensure that it compiles. If not, review the guides linked in the above section.
 
 ## Usage
 
 ### Configuration
 
-The configuration of a device is specified via a JSON configuration. In examples, this takes the form of a config.h file. See our [JsonConfigExample](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/JsonConfigExample) on how you can define a configuration. Note that there are a few different ways to define the configuration:
+The configuration of a device is specified via a JSON configuration. In examples, this takes the form of a config.h file. See our [JsonConfig](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Configuration/JsonConfig) on how you can define a configuration. Note that there are a few different ways to define the configuration:
 
 - In .ino file
 - External file, compact
@@ -35,7 +35,7 @@ The external .h file options are preferred, either of these two versions is fine
 
 See the [documentation](https://openslab-osu.github.io/Loom/html) or source code (.h files) for valid module parameter.
 
-For a more in depth explanation of using and buiding the configuration see this [page](https://github.com/OPEnSLab-OSU/Loom/wiki/Configuration).
+For a more in-depth explanation of using and building the configuration see this [page](https://github.com/OPEnSLab-OSU/Loom/wiki/Configuration).
 
 #### Including configuration 
 
@@ -54,7 +54,7 @@ Work is being done to build an interface that allows users to graphically specif
 
 ### Loom Manager 
 
-The `LoomManager` automates much of the operation of a Loom device, preventing you from having to individually manager each module. The most important features of the Manager are covered here.
+The `LoomManager` automates much of the operation of a Loom device, preventing you from having to individually manage each module. The most important features of the Manager are covered here.
 
 #### Parsing Configuration
 
@@ -74,7 +74,7 @@ Manager.print_config();
 
 #### Measure Data
 
-The manager provides a `measure()` method to automate the process of measuring data of all sensor type modules. The method does not take an arguments or return anything.
+The manager provides a `measure()` method to automate the process of measuring data of all sensor type modules. The method does not take an argument or return anything.
 
 ```cpp
 Manager.measure();
@@ -82,7 +82,7 @@ Manager.measure();
 
 #### Package Data
 
-Packaging data entails copying the measured data into a Json object. Non-sensor type modules may also package data to the Json, depending on `package_verbosity` settings. Use either of the following format to extract the packaged data from the manager.
+Packaging data entails copying the measured data into a Json object. Non-sensor type modules may also package data to the Json, depending on `package_verbosity` settings. Use either of the following formats to extract the packaged data from the manager.
 
 ```cpp
 JsonObject data1 = Manager.package();
@@ -91,7 +91,7 @@ JsonObject data2;
 Manager.package(data2);
 ```
 
-Note that you can also get the current state of the `LoomManager`s internal Json object at any time (without updating the data that is packaged) with `JsonObject internal_json (bool clear=true)`, which can be used as follows. By default this operation empties the Json object (so you can use it), if you do not want to clear the data, send argument false to the method.
+Note that you can also get the current state of the `LoomManager`s internal Json object at any time (without updating the data that is packaged) with `JsonObject internal_json (bool clear=true)`, which can be used as follows. By default, this operation empties the Json object (so you can use it), if you do not want to clear the data, send an argument false to the method.
 
 ```cpp
 JsonObject notClearedJson = Manager.internal_json(false);
@@ -109,11 +109,11 @@ After package data, you can add non-Loom data to the Json data package with `tem
 Manager.add_data("exampleModule", "key", 12345);
 ```
 
-You can also add to a Loom module's section of the data object. If the provided module name matches a component already in the data package, your data key value pair will be added to that component.
+You can also add to a Loom module's section of the data object. If the provided module name matches a component already in the data package, your data key-value pair will be added to that component.
 
 #### Print Json object
 
-If you want to print the Json object to the Serial monitor, the ArduinoJson library provides built in functionality to do so, formatting it to be easily readable.
+If you want to print the Json object to the Serial monitor, the ArduinoJson library provides built-in functionality to do so, formatting it to be easily readable.
 
 ```cpp
 JsonObject toPrint;
@@ -124,14 +124,14 @@ serializeJsonPretty(toPrint, Serial);
 
 #### Command Routing
 
-Some module support executing commands based on a command defined in a Json object. Rather than send the command directly to the intended module, you can just send it to the `LoomManager`, which will determine which module it goes to and forward the command to it.
+Some modules support executing commands based on a command defined in a Json object. Rather than send the command directly to the intended module, you can just send it to the `LoomManager`, which will determine which module it goes to and forward the command to it.
 
 ```
 JsonObject command;
 Manager.cmd_route(command);
 ```
 
-For more details on executing commands and how the Json of a command is structured, see the [Executing Commands](https://github.com/OPEnSLab-OSU/Loom/wiki/Executing-Commands) page.
+For more details on executing commands and how the Json of command is structured, see the [Executing Commands](https://github.com/OPEnSLab-OSU/Loom/wiki/Executing-Commands) page.
 
 #### More
 
@@ -139,11 +139,11 @@ See the [LoomManager Documentation](https://openslab-osu.github.io/Loom/html/cla
 
 ### Module
 
-All modules within Loom inherit from `LoomModule` and have access to any public `LoomModule` methods.  The same applies for the rest of the inheritance hierarchy. For example, any sensor (directly or indirectly) inherits from `LoomSensor` and thus has access to `LoomSensor` public methods. Inherited methods are shown in the documentation.
+All modules within Loom inherit from `LoomModule` and have access to any public `LoomModule` methods.  The same applies to the rest of the inheritance hierarchy. For example, any sensor (directly or indirectly) inherits from `LoomSensor` and thus has access to `LoomSensor` public methods. Inherited methods are shown in the documentation.
 
-The methods of modules managed by a LoomManager can be access with dot syntax. 
+The methods of modules managed by a LoomManager can be accessed with dot syntax. 
 
-For example if you wanted to access a relay module being managed by a `LoomManager`, you can access the `LoomRelay` module via:
+For example, if you wanted to access a relay module being managed by a `LoomManager`, you can access the `LoomRelay` module via:
 
 ```cpp
 // Manager is a LoomManager
@@ -170,14 +170,14 @@ Manager.Relay(2); // get third relay
 
 **Does not exist:** If any time you try to access a module that does not exist, rather than receiving a null pointer, you will just get a `LoomModuleStub` that will simply print out an error for any method you try to run on it.
 
-**Setting module access to variable:** Note that while you can technically set the module accessed to a variable, it is recommended against. For example:
+**Setting module access to a variable:** Note that while you can technically set the module accessed to a variable, it is recommended against. For example:
 
 ```cpp
 Loom_Relay relay = Manager.Relay();
 // relay and Manger.Relay() now refer to different objects
 ```
 
-In some cases behavior might work fine but as the two objects are different, changing one will not change the other.
+In some cases, behavior might work fine but as the two objects are different, changing one will not change the other.
 
 #### Available Methods
 
@@ -205,7 +205,7 @@ LPrint("abc", 123);
 // abc123
 ```
 
-**LPrintln:** Print variable number of arguments with newline after last element
+**LPrintln:** Print variable number of arguments with a newline after the last element
 
 ```cpp
 LPrintln("abc", 123);
@@ -213,7 +213,7 @@ LPrintln("abc", 123);
 // abc123
 ```
 
-**LPrintlnAll:** Print variable number of arguments with newline after each element
+**LPrintlnAll:** Print variable number of arguments with a newline after each element
 
 ```cpp
 LPrintlnAll(1, 2.34, true, "string", String("another string"));
@@ -233,7 +233,7 @@ LPrintlnAll(1, 2.34, true, "string", String("another string"));
 
 ## Contribute to Loom
 
-Is there hardware support or other feature you would like to add to Loom? Follow our [guide to contribute to Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/Contributing-to-Loom)
+Is there hardware support or other feature you would like to add to Loom? Follow our [guide to contributing to Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/Contributing-to-Loom)
 
 ## Basic Example
 
@@ -302,4 +302,4 @@ Many of the following tips can also be found in more detail on Adafruit's [Using
 
 - Open the Serial Monitor to view any output the board is printing:
   - Click magnifying glass icon or **Tools > Serial Monitor**
-- If the board seems to be frozen, the IDE says "Uploading to I\O board", or if the last program involved sleep, double tapping the reset button will 
+- If the board seems to be frozen, the IDE says "Uploading to I\O board", or if the last program involved sleep, double-tapping the reset button will 
