@@ -20,11 +20,15 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3266419.svg)](https://doi.org/10.5281/zenodo.3266419)
 
+## Introduction
+
+Loom is an ongoing multidisciplinary collaboration of the OPEnS Lab with a team of 20+ Computer Science and Electrical Engineering students to create a fully open source, modular, user friendly, sensor/actuator Arduino library and ecosystem. The project enables environmental research and conservation communities to overcome significant technical hurdles for creating new environmental, agricultural, and ecological instrumentation to measure, monitor, automate, and understand our world. 
+
 ## Table of Contents
 
 - [Introduction](#introduction)
 - [Objectives](#objectives)
-- [Key Features](#key-features)
+- [Features](#features)
 - [Arduino Setup](#arduino-setup)
 - [Installing Loom](#installing-loom)
 - [Quick Start](#quick-start)
@@ -35,10 +39,6 @@
 - [Versioning](#versioning)
 - [Resources](#resources)
 - [License](#license)
-
-## Introduction
-
-Loom is an ongoing multidisciplinary collaboration of the OPEnS Lab with a team of 20+ Computer Science and Electrical Engineering students to create a fully open source, modular, user friendly, sensor/actuator Arduino library and ecosystem. The project enables environmental research and conservation communities to overcome significant technical hurdles for creating new environmental, agricultural, and ecological instrumentation to measure, monitor, automate, and understand our world. 
 
 ## Objectives
 
@@ -51,15 +51,16 @@ Loom is an ongoing multidisciplinary collaboration of the OPEnS Lab with a team 
 - Interact with data and control signals on a network in realtime
 - Make data transmitted from local and remote locations available instantly from anywhere around the world
 
-## Key Features
+## Features
 
-- Quick to setup an entirely new project
-- Code contained in an Arduino library
-- System behavior defined with a configuration specification and minimal code
-- Extensive customizability for complex applications
-- Designed for extensibility
-- Variety of sensors and actuators supported 
-- Remote data logging to SD and internet in near real time
+Loom's feature rich ecosystem provides automation and management of many device sub-systems, so you can spend more time designing functionality and less time troubleshooting individual features. Some of Loom's core features include:
+- Run time/dynamic [configuration with JSON]() allows on-the-fly or in-the-field changes to your device
+- Robust [data logging]() to a variety of platforms including on board SD, OLED and google sheets
+- Manage a [network of devices]() allowing for coverage of more area
+- Never miss a measurement by adding real time reactivity with [interrupts]()
+- Ensure your devices survive all season and never waste an amp with our suite of [low power modes and sleep solutions]()
+
+Find a comprehensive list and deeper dives into individual features [here]()
 
 ## Arduino Setup
 
