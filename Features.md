@@ -2,10 +2,10 @@ The Loom library strives to be your one stop shop for embedded device rapid prot
 
 ## Table of Contents
 
-- [**Sub-Managers**](#Sub-Managers)
-- [Interrupt Manager](#interrupt-manager)
-- [Sleep Manager](#sleep-manager)
-- [Multiplexer](#multiplexer)
+- [Sub-Managers](#Sub-Managers)
+    - [Interrupt Manager](#interrupt-manager)
+    - [Sleep Manager](#sleep-manager)
+    - [Multiplexer](#multiplexer)
 
 # Sub-Managers
 
