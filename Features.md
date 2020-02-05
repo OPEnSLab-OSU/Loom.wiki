@@ -265,6 +265,8 @@ Manager.SleepManager.sleep();
 // program will continue here upon waking
 ```
 
+> Important note: At this point, only the STANDBY mode is supported.
+
 ***Note:*** see [Example ISRs](#example-isrs) for the type of ISR to link to associate with an interrupt that wakes the device  
 
 #### Power Off
