@@ -1,13 +1,13 @@
-If you don't find an answer to your question here or by searching the wiki create a github issue (How do I create a github issue?).
-
 # Frequently Asked Questions
 
 ## General
 
 #### How do I install Loom?
+- If you do not have the program the run(A.K.A. the IDE), check out the [Arduino Setup](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup)
+- If you have Arduino Setup, check out [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation)
 
 #### I found a bug! What do I do?
-You should create a GitHub issue documenting the bug so that we can fix it as quickly as possible!
+- You should create a GitHub issue documenting the bug so that we can fix it as quickly as possible!
 
 #### How do I create a github issue?
 
