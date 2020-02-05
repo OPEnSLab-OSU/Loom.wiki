@@ -5,6 +5,14 @@
 - [Optional Configuration](#optional-configuration)
 - [Loom Setup](#loom-setup)
 
+## Before You Start
+Before you start installing Arduino IDE and Loom, you need the following material to set up completely. 
+
+- Micro USB Cable that is not just for Power up usage
+- Adafruit Feather M0 Board
+- Solid Internet Connections
+
+
 ## Quick Setup
 
 If you are using a Mac, we have an (in development) install script to speed up this process by installing Loom, Loom's dependencies, Arduino cores, and relevant board profiles. 
@@ -73,7 +81,7 @@ Connect a USB Micro Cable between your Feather M0 and computer USB port, then se
 
 #### **Using an External Editor**
 
-The Arduino IDE editor is a bit limited, so if you want to use a different editor to modify your code, open the Arduino IDE preferences and check the 'Use External Editor' checkbox. This puts a blue tint over the code, and prevents it from being edited in the IDE. Instead, open up your preferred editor to modify your code - anytime you save in that editor, the code in the IDE should update.
+The Arduino IDE editor is a bit limited, so if you want to use a different editor to modify your code, open the Arduino IDE preferences and check the 'Use External Editor' checkbox. This puts a blue tint over the code and prevents it from being edited in the IDE. Instead, open up your preferred editor to modify your code - anytime you save in that editor, the code in the IDE should update.
 
 **Note –** you will probably still need to use the IDE to compile and upload your code to the devices (unless your external editor is an IDE that can do this)
 
