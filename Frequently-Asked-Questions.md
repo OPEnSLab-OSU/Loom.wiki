@@ -9,7 +9,10 @@
 #### I found a bug! What do I do?
 - You should create a GitHub issue documenting the bug so that we can fix it as quickly as possible!
 
-#### How do I create a github issue?
+#### How do I create a GitHub issue?
+- First, go to [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
+- Then, click the green box that says New Issue.
+- Click on Get Started for the following issue you have or click Open a blank issue below Project Specialization if the given prompts are not you want.  
 
 ## Internet
 
