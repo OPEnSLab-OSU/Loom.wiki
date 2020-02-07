@@ -40,20 +40,17 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
 
   - Click OK and restart the IDE  
 
-- Follow Adafruit's [instructions](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/setup) on how to:
-  - Install M0 board support for
-    - Arduino SAMD Boards (32-bits ARM Cortex-M0+)
-    - Adafruit SAMD Boards
+- Install M0 board support for Arduino (32-bits ARM Cortex-M0+) SAMD Board and Adafruit SAMD Board:
     
-  - Install boards short instructions:
-     - Open the Board Manager by navigating to Tools->Board->'Boards Manager' 
-     - Install Arduino SAMD Boards Support (version 1.6.11 or later), by typing **Arduino SAMD** in the top search bar. Click install on the entry named "Arduino SAMD Boards (32-bits ARM Cortex-M0+)"
-     - Install Adafruit SAMD Package to add board file definitions. Type **Adafruit SAMD** or **feather** in the top search bar. Click install on the entry named "Adafruit SAMD Boards". (Make sure the version is 1.5.7: not 1.5.9) The description of the package should mention support for feather M0
+  - Open the Board Manager by navigating to Tools->Board->'Boards Manager' 
+  - Install Arduino SAMD Boards Support (version 1.6.11 or later), by typing **Arduino SAMD** in the top search bar. Click install on the entry named "Arduino SAMD Boards (32-bits ARM Cortex-M0+)"
+  - Install Adafruit SAMD Package to add board file definitions. Type **Adafruit SAMD** or **feather** in the top search bar. Click install on the entry named "Adafruit SAMD Boards". (Make sure the version is 1.5.7: not 1.5.9) The description of the package should mention support for feather M0
      
-      - Close the board's manager and restart the IDE
-      - Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
+   - Close the board's manager and restart the IDE
+   - Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
      
-  - Install drivers if on Windows 7
+   - Install drivers if on Windows 7
+   - For more detailed instructions, go to [Adafruit's website](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/setup)
 
 ## Select Board
 
