@@ -66,6 +66,8 @@ Select: Tools > Board > **Adafruit Feather M0**
 
 **Show Verbose output during**: [check the upload box only]
 
+![Showing verbose output during upload box checked](https://i.ibb.co/g3vPQCZ/verbose-Output.png)
+
 ### Plug in your Feather M0 Board
 
 Connect a USB Micro Cable between your Feather M0 and computer USB port, then select your device via:
