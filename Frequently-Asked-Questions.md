@@ -3,7 +3,7 @@
 ## General
 
 #### How do I install Loom?
-- If you do not have the program the run(A.K.A. the IDE), check out the [Arduino Setup](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup)
+- If you do not have the program to run (A.K.A. the IDE), check out the [Arduino Setup](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup)
 - If you have Arduino Setup, check out [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation)
 
 #### I found a bug! What do I do?
