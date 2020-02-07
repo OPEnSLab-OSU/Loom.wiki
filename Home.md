@@ -84,7 +84,7 @@ Find a comprehensive list and deeper dives into individual features [here](https
 
 ## Documentation
 
-[Wiki](https://wiki.open-sensing.org/doku.php?id=loom) for general documentation not on GitHub or in Doxygen document
+[Wiki](https://github.com/OPEnSLab-OSU/Loom/wiki) for general documentation not on GitHub or in Doxygen document
 
 [Doxygen generated documentation](https://openslab-osu.github.io/Loom/html/index.html) for documentation of the code and how to use
 
