@@ -46,6 +46,7 @@ Or:
 **Windows**
 
 - Find the 'Dependencies' folder within the 'Loom_Auxiliary' folder
+- Unzip the 'All_Dependencies.zip' file and go into the 'All_Dependencies' folder
 - Select all of the zip folders
 - Right-click and use 7zip or equivalent to extract the folders (use "extract here")
 - Once all of the zip files have been extracted as folders, drag them all to the folder: `Documents/Arduino/libraries`
