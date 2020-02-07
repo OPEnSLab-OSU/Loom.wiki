@@ -78,6 +78,7 @@ If you already had Arduino and some libraries installed, it is possible that you
 - Start by compiling our Basic Loom examples (File > Examples > Loom > **Basic**) to ensure that it compiles. If not, review the previous steps.
   - Once the Basic example is open, click the checkbox icon "Verify" in the top. (This may take several minutes to compile, this is to be expected) 
   - You should get white-color font text readout mentioning a successful compilation and x% memory used.
+![Successful compilation message](https://i.ibb.co/kS8jFbj/Arduino.png)
   - *Note: may disregard orange-color warning text regarding nRF*
 
 ## Update Feather M0 WiFi Firmware
