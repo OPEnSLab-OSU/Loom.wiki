@@ -50,7 +50,7 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
    - Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
      
    - Install drivers if on Windows 7
-   - For more detailed instructions, go to [Adafruit's website](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/setup)
+   - For more detailed instructions, go to [Adafruit's IDE Setup](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/setup) page
 
 ## Select Board
 
