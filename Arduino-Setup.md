@@ -38,13 +38,19 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
 
     `https://adafruit.github.io/arduino-board-index/package_adafruit_index.json`
 
+<img src="https://i.ibb.co/fFmYt4r/1.png" alt="1" border="0"></a>
   - Click OK and restart the IDE  
 
 - Install M0 board support for Arduino (32-bits ARM Cortex-M0+) SAMD Board and Adafruit SAMD Board:
     
   - Open the Board Manager by navigating to Tools->Board->'Boards Manager' 
   - Install Arduino SAMD Boards Support (version 1.6.11 or later), by typing **Arduino SAMD** in the top search bar. Click install on the entry named "Arduino SAMD Boards (32-bits ARM Cortex-M0+)"
+
+<img src="https://i.ibb.co/qNB36fs/2.png" alt="2" border="0"></a>
+
   - Install Adafruit SAMD Package to add board file definitions. Type **Adafruit SAMD** or **feather** in the top search bar. Click install on the entry named "Adafruit SAMD Boards". (Make sure the version is 1.5.7: not 1.5.9) The description of the package should mention support for feather M0
+
+<img src="https://i.ibb.co/6NMg8Qg/3.png" alt="3" border="0"></a>
      
    - Close the board's manager and restart the IDE
    - Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
