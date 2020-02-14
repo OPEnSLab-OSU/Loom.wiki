@@ -61,7 +61,7 @@ Or:
 
 ### Restart IDE
 
-Restart Arduino for the libraries to refresh.
+Close and reopen Arduino for the libraries to refresh.
 
 ### Notes / Troubleshooting
 
