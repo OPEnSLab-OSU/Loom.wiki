@@ -90,7 +90,7 @@ If you already had Arduino and some libraries installed, it is possible that you
 
 ## Update Feather M0 WiFi Firmware
 
-If you are using an **Adafruit Feather M0 WiFi** board (this step is not relevant to non-WiFi Feathers), you will want to update the firmware to be able to use SSL  (used for Google Sheets and Spool). To do this:
+If you are using an **Adafruit Feather M0 WiFi**(https://github.com/OPEnSLab-OSU/Loom/wiki/Using-Loom-with-Google-Sheets) board (this step is not relevant to non-WiFi Feathers), you will want to update the firmware to be able to use SSL  (used for Google Sheets and Spool). To do this:
 
 - Open the `WiFiFirmwareUpdater` example from the File > Examples > Loom menu in the Arduino IDE
 - Make sure in the Tools > Board menu, that "Adafruit Feather M0" is selected
