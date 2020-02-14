@@ -21,6 +21,8 @@ Get the Loom code from here on [GitHub](https://github.com/OPEnSLab-OSU/Loom) (t
 - Otherwise, you can just download the zip folder
   - Use the Arduino IDE > Sketch > Include Library > Add .ZIP Library… to add the downloaded library
 
+<img src="https://i.ibb.co/DwYT939/6.png" alt="6" border="0"></a>
+
 ## **Install the Loom Dependencies**
 
 The Loom dependencies are provided [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/tree/master/Dependencies). You may want to download all of the auxiliary files, in which case you can press the green "Download" on the main page of the [Loom_Auxiliary repository](https://github.com/OPEnSLab-OSU/Loom_Auxiliary).
@@ -49,8 +51,13 @@ Or:
 - Unzip the "All_Dependencies.zip" file and go into the "All_Dependencies" folder
 - Select all of the zip folders
 - Right-click and use 7zip or equivalent to extract the folders (use "extract here")
+
+<img src="https://i.ibb.co/9pCCnYq/4.png" alt="4" border="0"></a>
+
 - Once all of the zip files have been extracted as folders, drag them all to the folder: `Documents/Arduino/libraries`
   - Note: copying does not always seem to work while dragging the folders does
+
+<img src="https://i.ibb.co/qF7ZsPW/5.png" alt="5" border="0"></a>
 
 ### Restart IDE
 
