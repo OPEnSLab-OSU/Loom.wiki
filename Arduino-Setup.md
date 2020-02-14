@@ -39,7 +39,7 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
     `https://adafruit.github.io/arduino-board-index/package_adafruit_index.json`
 
 <img src="https://i.ibb.co/fFmYt4r/1.png" alt="1" border="0"></a>
-  - Click OK and restart the IDE  
+  - Click OK, close and reopen the IDE  
 
 - Install M0 board support for Arduino (32-bits ARM Cortex-M0+) SAMD Board and Adafruit SAMD Board:
     
@@ -52,8 +52,7 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
 
 <img src="https://i.ibb.co/6NMg8Qg/3.png" alt="3" border="0"></a>
      
-   - Close the board's manager and restart the IDE
-   - Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
+   - Close the board's manager, close and reopen the IDE
      
    - Install drivers if on Windows 7
    - For more detailed instructions, go to [Adafruit's IDE Setup](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/setup) page
@@ -62,7 +61,7 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
 
 ### Set your Board Profile to the Feather M0
 
-Select: Tools > Board > **Adafruit Feather M0**
+Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
 
 ### Turn on Verbose output for Upload
 
