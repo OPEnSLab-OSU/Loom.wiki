@@ -21,7 +21,7 @@ If you followed our Arduino and Loom download guide, you should have all the lib
 You will initialize all of your sensors within the config.h file. Assuming you are using the same hardware, you will not need to edit the SD.ino file at all. 
 
 ![SD Default](https://i.ibb.co/3fbcdtn/SDdefault.png)
-Your initial SD config file should look like the picture above. What we need to do is initialize all of the sensors we will be using (in our case, it would only be the RTC). In our case, we will not be using the "PCF8523" component. Delete the following from your code:
+Your initial SD config file should look like the picture above. What we need to do is initialize all of the sensors we will be using (in our case, it would only be the RTC). This example will not be using the "PCF8523" component. Delete the following from your code:
 ```
 {\
     'name':'PCF8523',\
