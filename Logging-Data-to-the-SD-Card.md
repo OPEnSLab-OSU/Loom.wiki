@@ -1,4 +1,13 @@
-# How to Log Data to the SD Card
+# Table of Contents
+- [How to Log Data to the SD Card](https://github.com/OPEnSLab-OSU/Loom/wiki/Logging-Data-to-the-SD-Card/_edit#how-to-log-data-to-the-sd-card)
+- [Setting Up Your Hardware](https://github.com/OPEnSLab-OSU/Loom/wiki/Logging-Data-to-the-SD-Card/_edit#setting-up-your-hardware)
+- [Downloading Your Code](https://github.com/OPEnSLab-OSU/Loom/wiki/Logging-Data-to-the-SD-Card/_edit#downloading-your-code)
+- [Initializing Your Sensors](https://github.com/OPEnSLab-OSU/Loom/wiki/Logging-Data-to-the-SD-Card/_edit#initializing-your-sensors)
+- [Uploading Your Code](https://github.com/OPEnSLab-OSU/Loom/wiki/Logging-Data-to-the-SD-Card/_edit#uploading-your-code)
+- [Testing Your Code](https://github.com/OPEnSLab-OSU/Loom/wiki/Logging-Data-to-the-SD-Card/_edit#testing-your-code)
+- [Troubleshooting](https://github.com/OPEnSLab-OSU/Loom/wiki/Logging-Data-to-the-SD-Card/_edit#troubleshooting)
+
+## How to Log Data to the SD Card
 
 This guide is to help you get familiar with the process of logging data from sensors to the SD card. To do this, we will demonstrate this with the Adafruit Feather M0 Adalogger board that has a build in SD card chip reader. We will also be using the DS3231 Precision Real Time Clock (RTC) Featherwing board as well as the Featherwing Tripler Mini Kit. 
 
