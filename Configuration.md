@@ -81,7 +81,19 @@ Each Loom Module can be instantiated (created) by providing the any object listi
 ]
 ```
 
-The settings for each module correspond to the parameters of the module's constructor. The settings and possible values they can take are specified in the code, and generated in the [documentation](https://openslab-osu.github.io/Loom/html/index.html). Once the Loom Configurator is complete, you will not have to look at the code or documentation for these settings, as the web app will find and provide the possible values for you.
+The settings for each module correspond to the parameters of the module's constructor. Once the Loom Configurator is complete, you will not have to look at the code or documentation for these settings, as the web app will find and provide the possible values for you.
+### Where do I find this information?
+The settings and possible values they can take are specified in the code, and generated in the [documentation](https://openslab-osu.github.io/Loom/html/index.html). 
+Once you've gone to the Doxygen, you can click on the classes tab on the top of the website
+
+<img src="https://i.ibb.co/64j6v9L/1.png" alt="1" border="0"></a>
+
+Once you’re looking at the class list, you should be able to locate the name of your specific sensor or module that you want to use. After clicking on your sensor of desire, you can scroll down on the Doxygen page to the constructor documentation for the sensor (this may look different depending on what you’re working with). Down below is an example from the SD documentation. Once you’ve located the parameter information, you are ready to work on your config.h file.
+
+<img src="https://i.ibb.co/2PBnKmX/2.png" alt="2" border="0"></a>
+
+### What if the sensor is not in Doxygen?
+Posting an Issue on the Loom page is going to be your best solution to get this information. We will try to help any short term problems quickly and start making that documentation for that sensor or module available.
 
 ## How the Configuration is Processed
 
