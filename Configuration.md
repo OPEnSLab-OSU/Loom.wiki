@@ -92,6 +92,8 @@ Once you’re looking at the class list, you should be able to locate the name o
 
 <img src="https://i.ibb.co/2PBnKmX/2.png" alt="2" border="0"></a>
 
+You can follow a guide on how to setup a config.h file on the Configuration Setup page located [here](https://github.com/OPEnSLab-OSU/Loom/wiki/Configuration-Setup)
+
 ### What if the sensor is not in Doxygen?
 Posting an Issue on the Loom page is going to be your best solution to get this information. We will try to help any short term problems quickly and start making that documentation for that sensor or module available.
 
