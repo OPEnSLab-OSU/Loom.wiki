@@ -42,7 +42,7 @@ Close your Project and the text document and reopen the project only.
 Close your Project and the text document and reopen the project only.
 If you want, you may delete the New Text Document file because we don’t need it.
 * The config is split up into two sections: general and components. 
-* The general section is the collection of components you’ll be using
+* The general section is the collection of components you’ll be using. 
 Components is the individual electronics that you’ll be using
     - A list of supported hardware can be found [here](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support). 
 
