@@ -12,6 +12,13 @@ Loom has two functions that automatically powers up and down modules. These func
 ### Power Down
 This branch of code would come before the sleep function. First, be sure to write an interrupt in order to wake the board back up. This needs to come first before anything gets powered down. For an example, go to the [Hypnos example sleep code](https://github.com/OPEnSLab-OSU/Loom/blob/master/examples/Lab%20Examples/Hypnos_SD_Sleep/Hypnos_SD_Sleep.ino) on Loom. 
 
+In short, you need to set an alarm and ensure that after sleep, the same pin is configured so it "listens" for the interrupt signal again. This is how you would do that:
+
+```
+Loom.InterruptManager().RTC_alarm_duration(Timespan(0, 0, 0, 10)); // Sets an alarm to wake up 10 seconds into the future
+Loom.InterruptManager().reconnect_interrupt(12); // Ensures that pin 12 listens for the interrupt signal after sleep 
+```
+
 To power down your modules, use the function Loom.power_down(). This function iterates through a list of modules and powers down depending on what is available. Note, not every sensor / module is supported through the power_down and power_up functions. To check if your sensor is supported, go to the [Doxygen page](https://openslab-osu.github.io/Loom/html/annotated.html) and check to see if the power_up and power_down is under the listed operations. 
 ![Finding power up / down functions within Doxygen](https://i.postimg.cc/YCYMMh4R/powerup-down.png)
 
