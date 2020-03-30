@@ -27,7 +27,7 @@ Get the Loom code from here on [GitHub](https://github.com/OPEnSLab-OSU/Loom) (t
 
 The Loom dependencies are provided [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/tree/master/Dependencies). You may want to download all of the auxiliary files, in which case you can press the green "Download" on the main page of the [Loom_Auxiliary repository](https://github.com/OPEnSLab-OSU/Loom_Auxiliary).
 
-If you download a zip file of that repository, unzip it and then unzip the files in the dependencies folder. The unzipped folders should be moved to the Arduino libraries folder (follow Arduino's [guide](https://www.arduino.cc/en/guide/libraries) for more details on this process). Alternatively, if you just need the dependencies you can download just a zip of the dependencies [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip)
+If you download a zip file of that repository, unzip it and then unzip the files in the dependencies folder. The unzipped folders should be moved to the Arduino libraries folder (follow Arduino's [guide](https://www.arduino.cc/en/guide/libraries) for more details on this process). Alternatively, if you just need the dependencies you can download just a zip of the dependencies [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip).
 
 **Mac/Linux**
 
@@ -51,8 +51,9 @@ Or:
 - Unzip the "All_Dependencies.zip" file and go into the "All_Dependencies" folder
 - Select all of the zip folders
 - Right-click and use 7zip or equivalent to extract the folders (use "extract here")
+  - Alternatively, you can highlight the "All_Dependencies" folder and click "Extract all" on the top bar
 
-<img src="https://i.ibb.co/9pCCnYq/4.png" alt="4" border="0"></a>
+![Extracting Dependencies](https://i.postimg.cc/fRfD2MMR/extract-dependencies.jpg)
 
 - Once all of the zip files have been extracted as folders, drag them all to the folder: `Documents/Arduino/libraries`
   - Note: copying does not always seem to work while dragging the folders does
