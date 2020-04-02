@@ -29,7 +29,7 @@ The Loom dependencies are provided [here](https://github.com/OPEnSLab-OSU/Loom_A
 
 If you download a zip file of that repository, unzip it and then unzip the files in the dependencies folder. The unzipped folders should be moved to the Arduino libraries folder (follow Arduino's [guide](https://www.arduino.cc/en/guide/libraries) for more details on this process). Alternatively, if you just need the dependencies you can download just a zip of the dependencies [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip).
 
-**Mac/Linux**
+**Mac**
 
 Either: *(assuming Loom_Auxiliary folder was downloaded to the Downloads folder and is unzipped)*
 
@@ -45,7 +45,7 @@ Or:
 - Right-click and "Open With" an installed zip extracting application (like Unarchiver)
 - Once all of the zip files have been extracted as folders, drag them all to the folder: `Documents/Arduino/libraries `
 
-**Windows**
+**Windows/Linux**
 
 - Find the "Dependencies" folder within the "Loom_Auxiliary" folder
 - Unzip the "All_Dependencies.zip" file and go into the "All_Dependencies" folder
