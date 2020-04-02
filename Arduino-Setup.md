@@ -48,7 +48,7 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
 
 <img src="https://i.ibb.co/qNB36fs/2.png" alt="2" border="0"></a>
 
-  - Install Adafruit SAMD Package to add board file definitions. Type **Adafruit SAMD** or **feather** in the top search bar. Click install on the entry named "Adafruit SAMD Boards". (Make sure the version is 1.5.7, otherwise the files may not initialize correctly) The description of the package should mention support for feather M0
+  - Install Adafruit SAMD Package to add board file definitions. Type **Adafruit SAMD** or **feather** in the top search bar. Click install on the entry named "Adafruit SAMD Boards". (**IMPORTANT: ** Make sure the version is 1.5.7, otherwise the files may not initialize correctly) The description of the package should mention support for feather M0
 
 <img src="https://i.ibb.co/6NMg8Qg/3.png" alt="3" border="0"></a>
      
