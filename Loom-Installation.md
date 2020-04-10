@@ -15,7 +15,9 @@ If you haven't already, set up Arduino following our [Arduino IDE Setup Guide](h
 
 ## Install Loom Library 
 
-Get the Loom code from here on [GitHub](https://github.com/OPEnSLab-OSU/Loom) (the large green button)
+Get the Loom code from here on [GitHub](https://github.com/OPEnSLab-OSU/Loom)
+- Click the large green button stat says "Clone or Download"
+- Select Download Zip if given the option
 
 - If you intend to contribute to Loom you will probably want to clone the library
 - Otherwise, you can just download the zip folder
