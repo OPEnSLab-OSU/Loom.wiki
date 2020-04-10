@@ -29,8 +29,22 @@ To Install the Library into your Arduino IDE:
 <img src="https://i.ibb.co/DwYT939/6.png" alt="6" border="0"></a>
 
 ## **Install the Loom Dependencies**
+The Loom Library makes use of several other support libraries for functionality. You will need to download this Zip folder and place the unziped library folders into your **Arduino / libraries** folder on your computer.
 
-The Loom dependencies are provided [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/tree/master/Dependencies). You may want to download all of the auxiliary files, in which case you can press the green "Download" on the main page of the [Loom_Auxiliary repository](https://github.com/OPEnSLab-OSU/Loom_Auxiliary).
+**Quick Method:**
+- Download a zip of the dependencies [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip).
+- drag them all to the folder: `Documents/Arduino/libraries`
+  - Note: copying does not always seem to work while dragging the folders does
+
+<img src="https://i.ibb.co/qF7ZsPW/5.png" alt="5" border="0"></a>
+
+### Restart IDE
+
+Close and reopen Arduino for the libraries to refresh.
+
+**Slower Method:**
+- Press the green "Clone or Download" button on the main page of the [Loom_Auxiliary repository](https://github.com/OPEnSLab-OSU/Loom_Auxiliary).
+- Select Download Zip if given the option
 
 If you download a zip file of that repository, unzip it and then unzip the files in the dependencies folder. The unzipped folders should be moved to the Arduino libraries folder (follow Arduino's [guide](https://www.arduino.cc/en/guide/libraries) for more details on this process). Alternatively, if you just need the dependencies you can download just a zip of the dependencies [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip).
 
