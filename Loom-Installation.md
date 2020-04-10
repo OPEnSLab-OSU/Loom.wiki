@@ -33,7 +33,7 @@ The Loom Library makes use of several other support libraries for functionality.
 
 **Quick Method:**
 - Download a zip of the dependencies [here](https://github.com/OPEnSLab-OSU/Loom_Auxiliary/blob/master/Dependencies/All_Dependencies.zip).
-- drag them all to the folder: `Documents/Arduino/libraries`
+- drag all the library folders into the folder: `Documents/Arduino/libraries`
   - Note: copying does not always seem to work while dragging the folders does
 
 <img src="https://i.ibb.co/qF7ZsPW/5.png" alt="5" border="0"></a>
