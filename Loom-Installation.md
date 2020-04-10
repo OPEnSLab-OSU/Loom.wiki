@@ -19,9 +19,11 @@ Get the Loom code from here on [GitHub](https://github.com/OPEnSLab-OSU/Loom)
 - Click the large green button stat says "Clone or Download"
 - Select Download Zip if given the option
 
-- If you intend to contribute to Loom you will probably want to clone the library
+- (If you intend to contribute to Loom you will probably want to clone the library)
 - Otherwise, you can just download the zip folder
-  - Use the Arduino IDE > Sketch > Include Library > Add .ZIP Library… to add the downloaded library
+
+To Install the Library into your Arduino IDE:
+- Use the Arduino IDE > Sketch > Include Library > Add .ZIP Library… to add the downloaded library
 
 <img src="https://i.ibb.co/DwYT939/6.png" alt="6" border="0"></a>
 
