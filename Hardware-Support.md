@@ -410,6 +410,31 @@ The following pins are available for use with SDI-12 sensors:
 
 Additional pins may be operational, but they have not been verified.
 
+### Serial Sensors
+
+------
+
+### K30 CO2 Sensor
+
+**Resources:** [CO2Meter Product Page](https://www.co2meter.com/products/k-30-co2-sensor-module?variant=8463942) | [CO2 Datasheet](http://co2meters.com/Documentation/Datasheets/DS_SE_0118_CM_0024_Revised9%20(1).pdf)
+
+**Dependencies:** [Wiring_Private](https://github.com/esp8266/Arduino/blob/master/cores/esp8266/wiring_private.h)
+
+**Technical Details**
+
+- Can be customized in many ways to measure CO2
+- CO2 range: 0 to 100,000 ppm
+- Voltage range: 5.5-14V maximum, but 5 - 9v is preferred range
+- Serial Sensor UART 7-bit address 0xFE, 0X44, 0X00, 0X08, 0X02, 0X9F, 0X25
+
+**Additional Notes**
+
+For Hardware setup on MO board, these are the following pins to be connected:
+
+- **Feather MO:** 11 to RxD, 12 to TxD, USB to G+, and GND to G0
+
+The sensor needs to warm up about 6 minutes to get accurate data value. Please let it warm up first.  
+
 ## Actuators
 
 The following Actuators are currently supported by Project Loom:
