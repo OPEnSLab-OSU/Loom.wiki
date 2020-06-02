@@ -55,9 +55,19 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ### Cellular
 
-**Resources:** [Adafruit FONA 808 Product Page](https://www.adafruit.com/product/2542)
+**Resources:** [SparkFun LTE CAT Shield - SARA-R4 Product Page](https://www.sparkfun.com/products/14997)
 
-**Dependencies:** [Adafruit_FONA](https://github.com/adafruit/Adafruit_FONA)
+**Dependencies:** [TinyGSM](https://github.com/vshymanskyy/TinyGSM)
+
+**Features:**
+- The antenna has a gain of 3.8dBi around 1.7GHz to 2.7GHz
+
+**Additional Notes:**
+- Requires either to be plugged in with micro-USB or use a 5V power supply
+- Requires separate 3.3V connection to communicate with the circuit board
+- Uses a UART communication protocol
+- To automatically turn on within Loom, Pin 5 on the shield needs to be connected to digital write to drive high and low. Otherwise, the Power Button on the shield needs to be pressed after plugged into the power supply to turn the shield on
+
 
 ## Data Logging
 
