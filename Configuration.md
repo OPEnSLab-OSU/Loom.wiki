@@ -140,11 +140,11 @@ This specifies what modules the factory can create, not that it will necessarily
 
 **Factory Construction Options:**
 
-| Option    | Possible Settings             |
-| --------- | ----------------------------- |
-| Internet  | All, WiFi, Ethernet, Disabled |
-| Sensors   | Enabled, Disabled             |
-| Radios    | Enabled, Disabled             |
-| Actuators | Enabled, Disabled             |
-| Max       | Enabled, Disabled             |
+| Option    | Possible Settings                  |
+| --------- | ---------------------------------- |
+| Internet  | All, WiFi, Ethernet, LTE, Disabled |
+| Sensors   | Enabled, Disabled                  |
+| Radios    | Enabled, Disabled                  |
+| Actuators | Enabled, Disabled                  |
+| Max       | Enabled, Disabled                  |
 
