@@ -14,7 +14,7 @@ Loom offers logging to Google Sheets via a few different methods: (unchecked if 
 
 - [x] Ethernet
 - [x] WiFi
-- [ ] 2G Cellular
+- [x] 4G Cellular
 
 #### Ethernet
 
@@ -24,9 +24,9 @@ Hardware: [Adafruit Ethernet FeatherWing](https://www.adafruit.com/product/3201)
 
 Hardware: [Adafruit Feather M0 WiFi - ATSAMD21 + ATWINC1500](https://www.adafruit.com/product/3010)
 
-#### 2G Cellular
+#### 4G Cellular
 
-Hardware: [Adafruit FONA 808 - Mini Cellular GSM + GPS Breakout](https://www.adafruit.com/product/2542)
+Hardware: [SparkFun LTE CAT M1/NB-IoT Shield - SARA-R4](https://www.sparkfun.com/products/14997)
 
 ## Setup Spreadsheet and Script
 
@@ -50,7 +50,7 @@ Adding this script is easy. From your spreadsheet under the Tools menu, select S
 
 - Select **Tools** > **Script Editor**
 
-This  will open the script editor. Delete any existing code in the editor. Then paste the entirety of the [`Spreadsheet.gs`](https://github.com/OPEnSLab-OSU/Loom/blob/develop/GoogleScript/Spreadsheet.gs) file into the editor. The provided script does not need any modification. Next you need to publish your script by:
+This will open the script editor. Delete any existing code in the editor. Then paste the entirety of the [`Spreadsheet.gs`](https://github.com/OPEnSLab-OSU/Loom/blob/develop/GoogleScript/Spreadsheet.gs) file into the editor. The provided script does not need any modification. Next you need to publish your script by:
 
 - Save **File** > **Save** 
   - Give your script a name
@@ -101,16 +101,27 @@ You can then copy the URL you formed and paste it into a browser search bar. If 
 
 Once you have setup the sheet and script and have tested them, the remaining work is on the Loom device. You will probably want to start with a basic example to make sure the can get data from the device to the spreadsheet before adding more sensors and other functionality. 
 
-Our [`GoogleSheetsWiFi`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsWiFi) or  [`GoogleSheetsEthernet`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsEthernet) are good starting examples. Open it in the Arduino IDE
+Our [`GoogleSheetsWiFi`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsWiFi) or  [`GoogleSheetsEthernet`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsEthernet) or ['GoogleSheetsLTE'](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Publishing%20Platforms/GoogleSheetsLTE) are good starting examples. Open it in the Arduino IDE
 
-Information needed to run the example:
+All of the GoogleSheets publishing examples require this basic amount of information, look further below to find the specific details for each method of publishing:
 
-- A MAC address, get this from your organization
-- An IP address, you can use `[192,168,0,1]` if you don't have reason to change it
 - `<SCRIPT-ID>` with the ID of the script you added and published [previously](#add-script)
 - `<SHEET-ID>` with the ID of the Google Sheet you created [previously](#create-sheet)
 - `<TAB-NAME>` with the name of the tab you want to create (if does not already exist) and log to
-- This infomation will be put into the `config.h` configuration file.
+- This information will be put into the `config.h` configuration file.
+
+For GoogleSheeetsWifi, you will need the following information:
+- The host wifi network name, this should just be the network you’re currently connected to
+- The host wifi network password, this is the password required for the network you’re connected to, leave as “” if there is no required password
+
+For GoogleSheetsEthernet, you will need the following information:
+- A MAC address, get this from your organization
+- An IP address, you can use [192,168,0,1] if you don't have reason to change it
+
+For GoogleSheetsLTE, you will need the following information:
+- An Access Point Name (APN), will be from your nano sim card provider. Most likely to be hologram
+- Potentially a GPRS username and password, if you have one, it will be provided by the nano sim card provider. If not, leave these two fields as “”
+- If you wired one of the analog pins(A1-A5) from the Feather M0 to pin 5 on the LTE Shield, the name of the pin will be needed to automatically turn on the LTE shield. If this is not wired, leave as “” and turn the LTE shield on manually with the Power button after it is plugged into a power source.
 
 The object in the configuration for the Google sheets module looks like the following:
 
