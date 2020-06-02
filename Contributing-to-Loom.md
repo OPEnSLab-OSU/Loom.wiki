@@ -501,13 +501,13 @@ LoomManager Loom{ &ModuleFactory };
 
 **Factory Construction Options:**
 
-| Option    | Possible Settings             |
-| --------- | ----------------------------- |
-| Internet  | All, WiFi, Ethernet, Disabled |
-| Sensors   | Enabled, Disabled             |
-| Radios    | Enabled, Disabled             |
-| Actuators | Enabled, Disabled             |
-| Max       | Enabled, Disabled             |
+| Option    | Possible Settings                  |
+| --------- | ---------------------------------- |
+| Internet  | All, WiFi, Ethernet, LTE, Disabled |
+| Sensors   | Enabled, Disabled                  |
+| Radios    | Enabled, Disabled                  |
+| Actuators | Enabled, Disabled                  |
+| Max       | Enabled, Disabled                  |
 
 Disabled features that you do not need to save space.
 
