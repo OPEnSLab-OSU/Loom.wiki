@@ -101,7 +101,7 @@ You can then copy the URL you formed and paste it into a browser search bar. If 
 
 Once you have setup the sheet and script and have tested them, the remaining work is on the Loom device. You will probably want to start with a basic example to make sure the can get data from the device to the spreadsheet before adding more sensors and other functionality. 
 
-Our [`GoogleSheetsWiFi`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsWiFi) or  [`GoogleSheetsEthernet`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsEthernet) or ['GoogleSheetsLTE'](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Publishing%20Platforms/GoogleSheetsLTE) are good starting examples. Open it in the Arduino IDE
+Our [`GoogleSheetsWiFi`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsWiFi) or  [`GoogleSheetsEthernet`](https://github.com/OPEnSLab-OSU/Loom/tree/develop/examples/Publishing%20Platforms/GoogleSheetsEthernet) or [`GoogleSheetsLTE`](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Publishing%20Platforms/GoogleSheetsLTE) are good starting examples. Open it in the Arduino IDE
 
 All of the GoogleSheets publishing examples require this basic amount of information, look further below to find the specific details for each method of publishing:
 
