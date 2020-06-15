@@ -57,7 +57,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 **Resources:** [SparkFun LTE CAT Shield - SARA-R4 Product Page](https://www.sparkfun.com/products/14997)
 
-**Dependencies:** [TinyGSM](https://github.com/vshymanskyy/TinyGSM)
+**Dependencies:** [TinyGSM](https://github.com/vshymanskyy/TinyGSM) | [AdruinoHttpClient](https://github.com/arduino-libraries/ArduinoHttpClient)
 
 **Features:**
 - The antenna has a gain of 3.8dBi around 1.7GHz to 2.7GHz
