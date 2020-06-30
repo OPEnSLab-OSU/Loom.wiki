@@ -2,17 +2,17 @@
 
 ## Table of Contents
 
-- [How do I install Loom?](#How-do-I-install-Loom?)
-- [I found a bug! What do I do?](#I-found-a-bug!-What-do-I-do?)
-- [How do I create a GitHub issue?](#How-do-I-create-a-GitHub-issue?)
-- [How do I connect my Loom device to the internet?](#How-do-I-connect-my-Loom-device-to-the-internet?)
-- [How do I add a new sensor to Loom?](#How-do-I-add-a-new-sensor-to-Loom?)
-- [How do I contribute to Loom?](#How-do-I-contribute-to-Loom?)
-- [Why is Loom so slow to compile? Is there any way to make it faster?](#Why-is-Loom-so-slow-to-compile?-Is-there-any-way-to-make-it-faster?)
-- [I keep getting duplicate library errors. Help!](#I-keep-getting-duplicate-library-errors.-Help!)
-- [My Loom configuration won't run! What's wrong with it?](#My-Loom-configuration-won't-run!-What's-wrong-with-it?)
-- [I'm using an RTC and getting bad readings. What's going wrong?](#I'm-using-an-RTC-and-getting-bad-readings.-What's-going-wrong?)
-- [The sensor I want is in Loom but is not recording data properly. How do I fix that?](#The-sensor-I-want-is-in-Loom-but-is-not-recording-data-properly.-How-do-I-fix-that?)
+- [How do I install Loom?](#how-do-I-install-Loom)
+- [I found a bug! What do I do?](#i-found-a-bug-what-do-i-do)
+- [How do I create a GitHub issue?](#how-do-i-create-a-github-issue)
+- [How do I connect my Loom device to the internet?](#how-do-i-connect-my-loom-device-to-the-internet)
+- [How do I add a new sensor to Loom?](#how-do-i-add-a-new-sensor-to-loom)
+- [How do I contribute to Loom?](#how-do-i-contribute-to-Loom)
+- [Why is Loom so slow to compile? Is there any way to make it faster?](#why-is-loom-so-slow-to-compile-is-there-any-way-to-make-it-faster)
+- [I keep getting duplicate library errors. Help!](#i-keep-getting-duplicate-library-errors-help)
+- [My Loom configuration won't run! What's wrong with it?](#my-loom-configuration-wont-run-whats-wrong-with-it)
+- [I'm using an RTC and getting bad readings. What's going wrong?](#im-using-an-rtc-and-getting-bad-readings-whats-going-wrong)
+- [The sensor I want is in Loom but is not recording data properly. How do I fix that?](#the-sensor-i-want-is-in-loom-but-is-not-recording-data-properly-how-do-i-fix-that)
 
 ## General
 
