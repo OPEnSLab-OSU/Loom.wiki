@@ -85,6 +85,12 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 **Dependencies:** [SD](https://github.com/arduino-libraries/SD)
 
+### OLED Display
+
+**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/2900) | [Adafruit Breakout Product Page](https://www.adafruit.com/product/931)
+
+**Dependencies:**
+
 ### DS3231 RTC
 
 **Resources:** [Adafruit DS3231 Precision RTC FeatherWing Product Page](https://www.adafruit.com/product/3028)
@@ -535,9 +541,3 @@ Tri-color LEDs
 
 - Address can be changed by using solder bridges on the back of the board
 - **Initial Multiplexer address (0x70) conflicts with MB1232**
-
-### OLED Display
-
-**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/2900) | [Adafruit Breakout Product Page](https://www.adafruit.com/product/931)
-
-**Dependencies:**
