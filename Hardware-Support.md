@@ -115,6 +115,21 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ------
 
+### ADS1115 16-bit ADC
+
+**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/1085) | [Adafruit Datasheet](https://cdn-shop.adafruit.com/datasheets/ads1115.pdf)
+
+**Dependencies:** [Adafruit ADS1X15](https://github.com/adafruit/Adafruit_ADS1X15)
+
+**Technical Details**
+
+- 16 bit resolution
+- Sample rate of 8 to 860 samples/second
+- Power supply: 2.0V to 5.5V
+- Low current consumption: 150uA
+- 4 pin selectable I2C address
+- 4 single ended inputs | 2 differential inputs
+
 ### AS7262 Spectral Sensor (visible)
 
 **Resources:** [SparkFun Product Page](https://www.sparkfun.com/products/14347) | [AS7262 Datasheet](https://cdn.sparkfun.com/assets/f/b/c/c/f/AS7262.pdf) |[GitHub](https://github.com/sparkfun/Qwiic_Spectral_Sensor_AS726X)
@@ -256,7 +271,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ### MMA8451 Triple-Axis Accelerometer
 
-**Resources:** [Adafruit MMA8451 Accelerometer Breakout Product Page](https://www.adafruit.com/product/2019)
+**Resources:** [Adafruit MMA8451 Accelerometer Breakout Product Page](https://www.adafruit.com/product/2019) | [Adafruit Product Page](https://cdn-shop.adafruit.com/datasheets/MMA8451Q-1.pdf)
 
 **Dependencies:** [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor) | [Adafruit_MMA8451_Library](https://github.com/adafruit/Adafruit_MMA8451_Library)
 
@@ -319,6 +334,17 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 **Additional Notes**
 
 - Has a heater function to remove condensation
+
+## STEMMA Soil Sensor
+
+**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/4026) | [Adafruit Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor.pdf?timestamp=1594150809)
+
+**Dependencies:** [Adafruit Seesaw Library](https://github.com/adafruit/seesaw)
+
+**Technical Details**
+
+- 3V to 5V rating
+- 2 I2C addresses: 0x36 and 0x39
 
 ### TMP007 Contact-less Infrared Thermopile Sensor 
 
@@ -384,7 +410,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ### MAX31855 Thermocouple Amplifier
 
-**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/269)
+**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/269) | [Adafruit Datasheet](https://cdn-shop.adafruit.com/datasheets/MAX31855.pdf)
 
 **Dependencies:** [Adafruit-MAX31855-library](https://github.com/adafruit/Adafruit-MAX31855-library)
 
@@ -404,7 +430,7 @@ temperatures, when the amplifier is used in conjunction with a K-type thermocoup
 and the generic voltage operation allows the user to measure the voltage across any
 thermocouple attached to the amplifier.
 
-**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/3263)
+**Resources:** [Adafruit Product Page](https://www.adafruit.com/product/3263) | [Adafruit Datasheet](https://cdn-learn.adafruit.com/assets/assets/000/035/948/original/MAX31856.pdf)
 
 **Dependencies:** [Adafruit MAX31856](https://github.com/adafruit/Adafruit_MAX31856)
 
