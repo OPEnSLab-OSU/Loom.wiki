@@ -38,6 +38,11 @@ This readme lists the hardware currently supported by Loom, providing a brief de
 
 The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Network](https://github.com/nRF24/RF24Network)) need to be the optimized forks, not the defaults provided the Arduino library manager. 
 
+### Bluetooth
+
+**Resources:** [Adafruit Feather M0 Bluefruit Product Page](https://www.adafruit.com/product/2995)
+
+**Dependencies:** [Adafruit_BluefruitLE_nRF51](https://github.com/adafruit/Adafruit_BluefruitLE_nRF51)
 ## Internet Capabilities
 
 ### WiFi
