@@ -3,7 +3,8 @@ This readme lists the hardware currently supported by Loom, providing a brief de
 ## Table of Contents
 
 - [Processors](#processors)
-- [Communication Capabilities](#communication-capabilities)
+- [Telecommunication Capabilities](#telecommunication-capabilities)
+- [Internet Capabilities](#internet-capabilities)
 - [Data Logging](#data-logging)
 - [Sensors](#sensors)
 - [Actuators](#actuators)
@@ -15,17 +16,7 @@ This readme lists the hardware currently supported by Loom, providing a brief de
 
 **Resources**: [Adafruit M0 Documentation](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/overview) | [ATSAMD21 Datasheet](https://cdn-shop.adafruit.com/product-files/2772/atmel-42181-sam-d21_datasheet.pdf)
 
-## Communication Capabilities 
-
-### WiFi
-
-**Resources:** [Adafruit Feather M0 WiFi Product Page](https://www.adafruit.com/product/3010)
-
-**Dependencies:** [WiFi201](https://github.com/OPEnSLab-OSU/WiFi201)
-
-**Features:**
-
-- Works in Access Point mode as well as WPA-protected client mode
+## Telecommunication Capabilities 
 
 ### LoRa
 
@@ -46,6 +37,18 @@ This readme lists the hardware currently supported by Loom, providing a brief de
 **Dependencies:** [RF24](https://github.com/nRF24/RF24) | [RF24Network](https://github.com/nRF24/RF24Network)
 
 The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Network](https://github.com/nRF24/RF24Network)) need to be the optimized forks, not the defaults provided the Arduino library manager. 
+
+## Internet Capabilities
+
+### WiFi
+
+**Resources:** [Adafruit Feather M0 WiFi Product Page](https://www.adafruit.com/product/3010)
+
+**Dependencies:** [WiFi201](https://github.com/OPEnSLab-OSU/WiFi201)
+
+**Features:**
+
+- Works in Access Point mode as well as WPA-protected client mode
 
 ### Ethernet
 
