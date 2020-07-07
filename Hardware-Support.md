@@ -335,7 +335,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 - Has a heater function to remove condensation
 
-## STEMMA Soil Sensor
+### STEMMA Soil Sensor
 
 **Resources:** [Adafruit Product Page](https://www.adafruit.com/product/4026) | [Adafruit Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor.pdf?timestamp=1594150809)
 
