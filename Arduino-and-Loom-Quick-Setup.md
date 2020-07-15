@@ -43,6 +43,8 @@ Once it completes, you can install the [Arduino IDE](https://www.arduino.cc/en/m
 
 NOTE: When you open the Arduino IDE for the first time, there will be an error displayed about an invalid signature in the package index. You can ignore this or go to the board manager to update the index, it simply is a disparity between the Arduino command-line interface and IDE.
 
+<img src="https://i.ibb.co/JC4ZsgK/Fake-Error-Message.png" alt="Fake-Error-Message" border="0">
+
 ## Install the Arduino IDE
 
 - Download and install the latest version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software)
