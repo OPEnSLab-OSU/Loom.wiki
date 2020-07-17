@@ -62,13 +62,11 @@ Loom's feature rich ecosystem provides automation and management of many device 
 
 Find a comprehensive list and deeper dives into individual features [here](https://github.com/OPEnSLab-OSU/Loom/wiki/Features)
 
-## Arduino Setup
+## Installing Arduino and Loom
 
-[Arduino IDE Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup)
+[Installing Arduino and Loom Quick Setup](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-and-Loom-Quick-Setup)
 
-## Installing Loom
-
- [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation)
+[Installing Arduino and Loom Manual Setup](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-and-Loom-Manual-Setup)
 
 ## Quick Start
 
