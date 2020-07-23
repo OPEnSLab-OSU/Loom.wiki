@@ -65,7 +65,7 @@ This guide is intended to help users with the typical usage of Loom.
 If you are using an [**Adafruit Feather M0 WiFi**](https://github.com/OPEnSLab-OSU/Loom/wiki/Using-Loom-with-Google-Sheets) board (this step is not relevant to non-WiFi Feathers), you will want to update the firmware to be able to use SSL  (used for Google Sheets and Spool). To do this:
 
 - Open the `WiFiFirmwareUpdater` example from the File > Examples > Loom menu in the Arduino IDE
-- Make sure in the Tools > Board menu, that "Adafruit Feather M0" is selected
+- Make sure in the Tools > Board > Loom SAMD Boards menu, that "Loomified Feather M0" is selected
 - Plug in your Feather board and then make sure in the Tools > Port menu that you select the device with "Adafruit Feather M0" in the name
 - Upload the sketch to the board, once uploaded proceed to the next step
 - From the Tools menu in the Arduino IDE, select "WiFi101 / WiFiNINA Firmware Updater"
