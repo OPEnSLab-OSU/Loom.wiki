@@ -23,6 +23,10 @@ If you already have the Arduino IDE installed on your device, you can go [this s
 
 We highly recommend you use the provided install script to set up both the Arduino IDE and Loom on your device, even if for Windows users it requires you to additionally install a tool like Git Bash.
 
+NOTE: If you have installed Arduino IDE on Windows using the Microsoft Store, the quick install script will not work.
+
+NOTE: If you already have a previous version of Loom installed (V2.3 or older) you will need to delete duplicate libraries. Depending on your version of Arduino IDE, you may also need to uninstall and reinstall the latest version of the Arduino IDE.
+
 ### Windows
 
 You can find the Git Bash shell by clicking [here](https://gitforwindows.org/). You can follow a tutorial on how to set up Git Bash on your computer [here](https://www.stanleyulili.com/git/how-to-install-git-bash-on-windows/). Once you have Git Bash Shell installed, you can open a Git Bash window and execute the script by running the following command:
@@ -69,7 +73,7 @@ Navigate to Tools->Board->Loom SAMD Boards, the Loomified Feather M0 boards shou
 
 ![Showing verbose output during upload box checked](https://i.ibb.co/g3vPQCZ/verbose-Output.png)
 
-### Plug in your Feather M0 Board
+### Plugin your Feather M0 Board
 
 Connect a USB Micro Cable between your Feather M0 and computer USB port, then select your device via:
 
@@ -93,7 +97,7 @@ If you are using an [**Adafruit Feather M0 WiFi**](https://github.com/OPEnSLab-O
 
 - Open the `WiFiFirmwareUpdater` example from the File > Examples > Loom menu in the Arduino IDE
 - Make sure in the Tools > Board > Loom SAMD Boards menu, that "Loomified Feather M0" is selected
-- Plug in your Feather board and then make sure in the Tools > Port menu that you select the device with "Adafruit Feather M0" in the name
+- Plugin your Feather board and then make sure in the Tools > Port menu that you select the device with "Adafruit Feather M0" in the name
 - Upload the sketch to the board, once uploaded proceed to the next step
 - From the Tools menu in the Arduino IDE, select "WiFi101 / WiFiNINA Firmware Updater"
 - In the window that opens:
