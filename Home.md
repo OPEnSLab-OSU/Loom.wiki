@@ -83,7 +83,9 @@ Find a comprehensive list and deeper dives into individual features [here](https
 
 [Wiki](https://github.com/OPEnSLab-OSU/Loom/wiki) for general documentation not on GitHub or in Doxygen document
 
-[Doxygen generated documentation](https://openslab-osu.github.io/Loom/html/index.html) for documentation of the code and how to use
+[Doxygen generated documentation Version 1](https://openslab-osu.github.io/Loom/html/index.html) for more verbose documentation that is designed for developers
+
+[Doxygen generated documentation Version 2](https://openslab-osu.github.io/Loom/index.html) for more user-friendly documenation that is designed for end-users
 
 ***Note***: The documentation does not currently update automatically, if would want to be sure you have the most up to date version of the documentation, you can run Doxygen to manually generate a local copy of the documentation. See the Doxygen website on how to [Install Doxygen](http://www.doxygen.nl/manual/install.html) and [Doxygen Usage](http://www.doxygen.nl/manual/doxygen_usage.html). 
 
