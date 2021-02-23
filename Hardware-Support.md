@@ -113,6 +113,8 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ### I2C Sensors
 
+**Note: The [DS3231](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support#ds3231-rtc) and [MPU6050 accelerometer](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support#mpu6050-accelerometer--gyroscope) have conflicting I2C addresses as they both share 0x68. The DS3231 address can not be changed, so when using both of these modules together, the DS3231 needs to be set to 0x68 and the MPU6050 should be set to 0x69.**
+
 ------
 
 ### ADS1115 16-bit ADC
