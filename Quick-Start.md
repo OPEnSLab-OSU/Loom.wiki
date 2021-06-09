@@ -2,7 +2,7 @@ This guide is intended to help users with the typical usage of Loom.
 
 ## Table of Contents
 
-- [Setup](setup)
+- [Setup](#setup)
 - [Run an Example](#run-an-example)
 - [Usage](#usage)
 - [Adapting Examples](#adapting-examples)
@@ -12,10 +12,10 @@ This guide is intended to help users with the typical usage of Loom.
 
 ## Setup
 
-If you haven't already, set up Arduino following our following guides:
+If you haven't already, set up Arduino following our guides:
 
-- [IDE Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup) 
-- [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation)
+- [IDE Setup Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-and-Loom-Quick-Setup#install-the-arduino-ide) 
+- [Loom Installation Guide](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-and-Loom-Quick-Setup)
 
 ## Run an Example
 
