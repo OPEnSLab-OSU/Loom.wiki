@@ -81,7 +81,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ### SD Card
 
-**Resources:** [Adafruit Featherwing Product Page](https://www.adafruit.com/product/2922) | [Adafruit Breakout Product Page](https://www.adafruit.com/product/254)
+**Resources:** [Adafruit Featherwing Product Page](https://www.adafruit.com/product/2922) | [Adafruit Breakout Product Page](https://www.adafruit.com/product/254) | [Hypnos Github](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 
 **Dependencies:** [SD](https://github.com/arduino-libraries/SD)
 
@@ -93,7 +93,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ### DS3231 RTC
 
-**Resources:** [Adafruit DS3231 Precision RTC FeatherWing Product Page](https://www.adafruit.com/product/3028)
+**Resources:** [Adafruit DS3231 Precision RTC FeatherWing Product Page](https://www.adafruit.com/product/3028) | [Hypnos Github](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 
 **Dependencies:** [OPEnS_RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC)
 
@@ -198,7 +198,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 - Contained in the same sensor with FXOS8700
 
-### FXOS8700 3-Axis Accelerometer/Magentometer
+### FXOS8700 3-Axis Accelerometer/Magnetometer
 
 **Resources:** [Adafruit Product Page](https://www.adafruit.com/product/3463) | [FXOS8700 Datasheet](https://cdn-learn.adafruit.com/assets/assets/000/043/458/original/FXOS8700CQ.pdf?1499125614)
 
