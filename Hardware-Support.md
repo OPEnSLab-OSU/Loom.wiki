@@ -79,11 +79,26 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ## Data Logging
 
+### Hypnos Board
+
+**Resources:** [SD Card](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support#sd-card) | [DS3231 RTC](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support#ds3231-rtc) | [Hypnos GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
+
+**Dependencies:** [SD](https://github.com/arduino-libraries/SD) | [OPEnS_RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC)
+
+**Technical Details:**
+
+- In-house OPEnS PCB specialized for data logging, time keeping, and power switching
+- SD card module for data logging
+- DS3231 RTC for time keeping
+- Power switching functionality through onboard MOSFETs
+
 ### SD Card
 
-**Resources:** [Adafruit Featherwing Product Page](https://www.adafruit.com/product/2922) | [Adafruit Breakout Product Page](https://www.adafruit.com/product/254) | [Hypnos Github](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
+**Resources:** [Adafruit Featherwing Product Page](https://www.adafruit.com/product/2922) | [Adafruit Breakout Product Page](https://www.adafruit.com/product/254)
 
 **Dependencies:** [SD](https://github.com/arduino-libraries/SD)
+
+**Note:** There is a pin conflict between the Adafruit SD modules and [Adafruit Ethernet Featherwing](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support#ethernet). Using both at the same time will result in one of the two modules not working
 
 ### OLED Display
 
@@ -93,7 +108,7 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 ### DS3231 RTC
 
-**Resources:** [Adafruit DS3231 Precision RTC FeatherWing Product Page](https://www.adafruit.com/product/3028) | [Hypnos Github](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
+**Resources:** [Adafruit DS3231 Precision RTC FeatherWing Product Page](https://www.adafruit.com/product/3028)
 
 **Dependencies:** [OPEnS_RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC)
 
@@ -103,11 +118,15 @@ The libraries for nRF support ([RF24](https://github.com/nRF24/RF24) and [RF24Ne
 
 **Dependencies:** [OPEnS_RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC)
 
+**Note:** There is a pin conflict between the Adafruit SD modules and [Adafruit Ethernet Featherwing](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support#ethernet). Using both at the same time will result in one of the two modules not working
+
 ### Adafruit Feather M0 Adalogger
 
 **Resources:** [Adafruit Feather M0 Adalogger Product Page](https://www.adafruit.com/product/2796)
 
 **Dependencies:** [SD](https://github.com/arduino-libraries/SD)
+
+**Note:** There is a pin conflict between the Adafruit SD modules and [Adafruit Ethernet Featherwing](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support#ethernet). Using both at the same time will result in one of the two modules not working
 
 ## Sensors
 
