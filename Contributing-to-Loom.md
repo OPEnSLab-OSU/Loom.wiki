@@ -6,7 +6,6 @@
 - [Documenting Additions](#documenting-additions)
 - [Creating an Example](#creating-an-example)
 - [Making a Pull Request](#making-a-pull-request)
-- [Editing the Board Profile(#editing-the-board-profile)
 
 ## Create Branch or Fork
 
