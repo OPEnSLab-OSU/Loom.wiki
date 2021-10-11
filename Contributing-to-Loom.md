@@ -6,7 +6,7 @@
 - [Documenting Additions](#documenting-additions)
 - [Creating an Example](#creating-an-example)
 - [Making a Pull Request](#making-a-pull-request)
-
+- [Editing the Board Profile](#editing-the-board-profile)
 ## Create Branch or Fork
 
 See this GitHub guide on [Forking Projects](https://guides.github.com/activities/forking/) or this more in depth [GitHub help article](https://help.github.com/en/articles/fork-a-repo) on how to create and use forks of a repository.
