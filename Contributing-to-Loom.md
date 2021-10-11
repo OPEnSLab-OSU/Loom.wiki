@@ -629,3 +629,20 @@ Once you have written and tested you example(s), you can copy it into the Loom/e
 ## Making a Pull Request
 
 See this GitHub's [Creating a pull request](https://help.github.com/en/articles/creating-a-pull-request) or [Creating a pull request from a fork](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) on how to do this.
+
+## Editing the Board Profile
+
+This is essentially the process for updating the board profile. This will enable the ability to change the compiler that is used to compile the Loom library.
+
+1. Download Loom master zip file
+2. Go to loom AUX repo
+3. update SAMD (Library) folder
+4. Start new release 
+5. update package_loom_index.json file (add new entry for new version)
+6. Change version number on platform.txt file
+7. Open libraries folder and delete loom master.
+8.  Place the new Loom folder in that you edited.
+9. Delete old SAMD zip file and make a new one with the new folder.
+10. Commit to develop and test until ready to commit to master (If needed)
+11. when adding new release make sure you drop the SAMD zip into the release
+12. Publish release
