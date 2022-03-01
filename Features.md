@@ -13,7 +13,7 @@ While there will always be variation in functionality from device to device, the
 
 ## Interrupt Manager
 
-The `Loom_Interrupt_Manager` is used to manage interrupts of a variety of types (e.g. external, RTC alarm, internal timer, interal stopwatch).
+The `Loom_Interrupt_Manager` is used to manage interrupts of a variety of types (e.g. external, RTC alarm, internal timer, internal stopwatch).
 
 #### Interrupt Signal Types
 
@@ -27,7 +27,7 @@ The `Loom_Interrupt_Manager` is used to manage interrupts of a variety of types 
 
 ### ISRS
 
-Interrupts need to be associated with an interrupt service routines (ISR). An ISR is a basic function that runs immediately when the interrupt happens, temporarily jumping from whatever the program was currently executing, before return to what it was doing. As such, you want ot keep your ISRs as simple as possible.
+Interrupts need to be associated with an interrupt service routine (ISR). An ISR is a basic function that runs immediately when the interrupt happens, temporarily jumping from whatever the program was currently executing, before returning to what it was doing. As such, you want to keep your ISRs as simple as possible.
 
 Things to generally avoid in ISRs (see [Check Flag ISRs](#check-flag) if you want to use the following):
 
