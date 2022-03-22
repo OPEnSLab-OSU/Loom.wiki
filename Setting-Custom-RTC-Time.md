@@ -46,7 +46,17 @@ In order for the RTC to be reinitialized with a new time, it must first be reset
 5. Reinsert the battery fully
 
 ### Adalogger
-- Todo
+1. Locate the coin-cell battery on the same side as the SD card
+<img src="https://i.ibb.co/KKSr17K/adalogger3.jpg" width="25%" height="25%">
+
+2. Gently push down on the metal latch to pop the battery out of place
+<img src="https://i.ibb.co/4ZLSR2y/adalogger2.jpg" width="25%" height="25%">
+
+3. Gently remove the battery with your fingers
+<img src="https://i.ibb.co/nL8Zbb5/adalogger1.jpg" width="25%" height="25%">
+
+4. Wait roughly three seconds (allows time for the RTC to lose power and reset)
+5. Reinsert the battery fully
 
 ## Compiling & Uploading Sketch
 Once the RTC has been reset and config.h has been modified to allow for custom time, you can then go ahead and compile and upload a sketch making use of the RTC (if you do not currently have one, you may use any one of the examples provided by Loom by going to Files > Examples > Loom > RTC in the Arduino IDE).  
@@ -57,7 +67,7 @@ If everything worked correctly, you will see a message saying "Done uploading."
 <img src="https://i.ibb.co/wwZyzcj/upload-button.jpg" width="50%" height="50%">
 
 
-## Entering Custom Time
+## Entering Custom Time (for both DS3231 and PCF8523)
 1. The sketch will then wait a bit for you to open the serial monitor before continuing, which you can do by clicking the magnifying glass in the top-right corner of the IDE.  
 
 <img src="https://i.ibb.co/5KLCZh8/serial-monitor.jpg" width="50%" height="50%">
