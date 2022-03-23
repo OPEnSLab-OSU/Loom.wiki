@@ -25,7 +25,7 @@ Currently, the RTC module in Loom defaults to using compilation time (however, t
 },\
 ```
 
-- The first parameter (10) represents the timezone and can be set to whatever you please. For the purpose of this guide, we will be using Pacific Daylight Time (PDT). For list of codes for other time-zones, please consult the RTC documentation.
+- The first parameter (10) represents the timezone and can be set to whatever you please. For the purpose of this guide, we will be using Pacific Daylight Time (PDT). For list of codes for other time-zones, please consult the [RTC documentation](https://openslab-osu.github.io/Loom/doxygenV2/html/class_loom___d_s3231.html).
 - The second parameter sets use_local_time to true, which allows your custom time to appear in log files alongside the converted UTC time.
 - The third parameter sets custom_time to true, which allows you to actually enter your custom time via serial monitor.
 
