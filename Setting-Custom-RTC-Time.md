@@ -79,7 +79,7 @@ If you have inherited a board with a coin-cell battery already in it, it is poss
 
 2. Once the serial monitor is open, you should see a prompt from the RTC asking you to input a custom time. You will be prompted for year, month, day, hour, minute, and second (in that order).  
 
-<img src="https://i.ibb.co/LzzBSsS/time-prompt-hl.jpg">
+<img src="https://i.ibb.co/DbyNpN6/time-prompt-hl.jpg">
 
 
 3. To send input to the device, locate the input field at the top of the serial monitor. Type in your times here (following the format given by the prompt), then hit Enter or click Send.  
