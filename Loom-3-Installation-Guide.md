@@ -1,4 +1,3 @@
-# Loom 3 Installation Guide
 This guide will demonstrate how to install Loom 3 either automatically via scripts or manually. Before continuing, you must already have Arduino and Loom board profiles setup, instructions for which can be found [here](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-and-Loom-Manual-Setup).
 
 ## Table of Contents
