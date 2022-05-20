@@ -25,7 +25,7 @@ In the event automatic installation fails, you will need to perform a manual ins
 
 ### Windows
 * Download: [Loom3_Windows.zip](https://github.com/OPEnSLab-OSU/Loom/releases/download/3.1/Loom3_Windows.zip)
-* Navigate to your Arduino packages folder (typically: C:\Users\<Username>\AppData\Local\Arduino15\packages)
+* Navigate to your Arduino packages folder (typically: C:\Users\\\<Username\>\AppData\Local\Arduino15\packages)
 <img src="https://i.ibb.co/B6JsYGj/Packages-Windows.png">
 
 * Rename the `loom` folder (which is currently Loom version 2.5) to something like `loom_bak` if you wish to keep Loom 2 around as a backup. Otherwise, move it elsewhere or delete it.
@@ -34,5 +34,22 @@ In the event automatic installation fails, you will need to perform a manual ins
 * Loom 3 should now be installed. Continue to verification step.
 
 ### Linux
+* Download: [Loom3_Linux.zip](https://github.com/OPEnSLab-OSU/Loom/releases/download/3.1/Loom3_Linux.zip)
+* Navigate to your Arduino packages folder (typically: /home/\<Username\>/.arduino15/packages)
+<img src="https://i.ibb.co/vvZJMFT/Packages-Linux.png">
+
+* Rename the `loom` folder (which is currently Loom version 2.5) to something like `loom_bak` if you wish to keep Loom 2 around as a backup. Otherwise, move it elsewhere or delete it.
+* Extract Loom3_Linux.zip to the packages folder
+* Since it will likely be extracted as `Loom3_Linux`, rename it to simply `loom`
+* Loom 3 should now be installed. Continue to verification step.
 
 ## Verification
+* Open your Arduino IDE
+* Navigate to Tools->Board->Loom SAMD Boards and select `Loomified v3 Feather M0`
+<img src="https://i.ibb.co/PDHMH54/Loom3-Board.png">
+
+* Verify you see options to enable/disable Radio, Sensors, etc.
+<img src="https://i.ibb.co/zJ14hF7/Loom3-Options.png">
+
+* If everything looks good, Loom 3 has been successfully installed!
+* If not, please revert to your previous Loom installation (by deleting any files you copied into packages and moving your backed up Loom 2 folder back into packages) and try again.
