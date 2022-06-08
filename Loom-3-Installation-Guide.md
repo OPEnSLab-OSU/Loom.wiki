@@ -19,6 +19,12 @@ If you completed a default Arduino installation, the automated scripts should in
 * Automatic installation will then begin.
 * Loom 3 should now be installed. Continue to verification step.
 
+### Mac
+* Download [Loom3_Mac_install.sh](https://github.com/OPEnSLab-OSU/Loom/releases/download/3.1/Loom3_Mac_install.sh)
+* From a terminal window, navigate to the folder where the downloaded file resides and execute it with: `bash Loom3_Mac_install.sh`
+* Automatic installation will then begin.
+* Loom 3 should now be installed. Continue to verification step.
+
 ## Manual Installation
 In the event automatic installation fails, you will need to perform a manual installation of Loom 3.
 
@@ -40,6 +46,16 @@ In the event automatic installation fails, you will need to perform a manual ins
 * Rename the `loom` folder (which is currently Loom version 2.5) to something like `loom_bak` if you wish to keep Loom 2 around as a backup. Otherwise, move it elsewhere or delete it.
 * Extract Loom3_Linux.zip to the packages folder
 * Since it will likely be extracted as `Loom3_Linux`, rename it to simply `loom`
+* Loom 3 should now be installed. Continue to verification step.
+
+### Mac
+* Download: [Loom3_Mac.zip](https://github.com/OPEnSLab-OSU/Loom/releases/download/3.1/Loom3_Mac.zip)
+* Navigate to your Arduino packages folder (typically: /Users/\<Username\>/Library/Arduino15/packages)
+<img src="update_me">
+
+* Rename the `loom` folder (which is currently Loom version 2.5) to something like `loom_bak` if you wish to keep Loom 2 around as a backup. Otherwise, move it elsewhere or delete it.
+* Extract Loom3_Mac.zip to the packages folder
+* Since it will likely be extracted as `Loom3_Mac`, rename it to simply `loom`
 * Loom 3 should now be installed. Continue to verification step.
 
 ## Verification
